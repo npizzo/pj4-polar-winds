@@ -1,0 +1,550 @@
+{
+  "method": "ACCIV; author 2020 configurations, adapted input pairs for independently navigated exact Table 1 exposures",
+  "status": "Exploratory reconstruction; 2021/2023 author fields unavailable for numerical comparison",
+  "epochs": {
+    "2020_reference": {
+      "valid_fraction": 1.0,
+      "speed_screen_rejected_fraction": 0.0,
+      "ring_speed_p95_m_s": 143.94264833194146,
+      "pass4_vs_pass5": {
+        "u": {
+          "n": 52769,
+          "bias": -0.2954232586044165,
+          "rmse": 1.7101369867466178,
+          "correlation": 0.9997745184891438
+        },
+        "v": {
+          "n": 52769,
+          "bias": -0.15377648479362252,
+          "rmse": 1.3792615334498692,
+          "correlation": 0.9997360263648096
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": -1.3380348107078995e-07,
+          "rmse": 3.998204370743116e-06,
+          "correlation": 0.9935327152337766
+        }
+      },
+      "published2020_benchmark": {
+        "u": {
+          "n": 52769,
+          "bias": 0.0,
+          "rmse": 0.0,
+          "correlation": 1.0
+        },
+        "v": {
+          "n": 52769,
+          "bias": 0.0,
+          "rmse": 0.0,
+          "correlation": 1.0
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": 0.0,
+          "rmse": 0.0,
+          "correlation": 1.0
+        }
+      },
+      "accepted_tracking_diagnostics": {
+        "tie_points": 35568,
+        "normalized_correlation_p10_p50_p90": [
+          0.6084342203359568,
+          0.8016933207500696,
+          0.9357093473170964
+        ],
+        "residual_advection_correction_rms_m_s": 3.7296343305654314,
+        "note": "Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy."
+      },
+      "southern_u_peak_m_s": 152.2827013745485,
+      "provenance": {
+        "case": "2020_reference",
+        "inputs": "Published 2020 navigation and settings",
+        "method": "ACCIV published 2020 settings; exact cases use independently navigated Table 1 images and adapted pair indices/time limits"
+      }
+    },
+    "2020_exact": {
+      "valid_fraction": 0.987346613197548,
+      "speed_screen_rejected_fraction": 0.0002804579112806,
+      "ring_speed_p95_m_s": 145.4606238141141,
+      "pass4_vs_pass5": {
+        "u": {
+          "n": 52769,
+          "bias": -0.04173944889268475,
+          "rmse": 2.2332133140126857,
+          "correlation": 0.999540391985657
+        },
+        "v": {
+          "n": 52769,
+          "bias": -0.42266792052433133,
+          "rmse": 2.443098149353992,
+          "correlation": 0.9987409004622385
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": -1.544655487047495e-07,
+          "rmse": 4.171614403757638e-06,
+          "correlation": 0.9913997754302494
+        }
+      },
+      "published2020_benchmark_interpolated": {
+        "u": {
+          "n": 52769,
+          "bias": -2.6900926023916427,
+          "rmse": 27.715627281007322,
+          "correlation": 0.9368771006342084
+        },
+        "v": {
+          "n": 52769,
+          "bias": 21.74475300844348,
+          "rmse": 48.06098850472431,
+          "correlation": 0.7011938972758983
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": -3.919471421837312e-06,
+          "rmse": 3.3980154121797305e-05,
+          "correlation": 0.48588157691086775
+        }
+      },
+      "accepted_tracking_diagnostics": {
+        "tie_points": 15279,
+        "normalized_correlation_p10_p50_p90": [
+          0.5789533222562828,
+          0.7460888596662649,
+          0.9067310994777412
+        ],
+        "residual_advection_correction_rms_m_s": 4.781325129352829,
+        "note": "Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy."
+      },
+      "southern_u_peak_m_s": 117.42184138551005,
+      "provenance": {
+        "case": "2020_exact",
+        "inputs": [
+          {
+            "date": "2020-09-20",
+            "time": "02:59:28",
+            "obs_id": "ie0l52eaq",
+            "proposal": "15929",
+            "file": "ie0l52eaq_drz.fits",
+            "uri": "mast:HST/product/ie0l52eaq_drz.fits"
+          },
+          {
+            "date": "2020-09-20",
+            "time": "03:12:41",
+            "obs_id": "ie0ld2edq",
+            "proposal": "15929",
+            "file": "ie0ld2edq_drz.fits",
+            "uri": "mast:HST/product/ie0ld2edq_drz.fits"
+          },
+          {
+            "date": "2020-09-20",
+            "time": "12:30:58",
+            "obs_id": "ie0l54g2q",
+            "proposal": "15929",
+            "file": "ie0l54g2q_drz.fits",
+            "uri": "mast:HST/product/ie0l54g2q_drz.fits"
+          },
+          {
+            "date": "2020-09-20",
+            "time": "12:57:42",
+            "obs_id": "ie0l54g9q",
+            "proposal": "15929",
+            "file": "ie0l54g9q_drz.fits",
+            "uri": "mast:HST/product/ie0l54g9q_drz.fits"
+          }
+        ],
+        "method": "ACCIV published 2020 settings; exact cases use independently navigated Table 1 images and adapted pair indices/time limits"
+      }
+    },
+    "2021_exact": {
+      "valid_fraction": 1.0,
+      "speed_screen_rejected_fraction": 0.0,
+      "ring_speed_p95_m_s": 146.68259434821255,
+      "pass4_vs_pass5": {
+        "u": {
+          "n": 52769,
+          "bias": -0.3179264950883287,
+          "rmse": 2.0088148160332326,
+          "correlation": 0.9996655851091016
+        },
+        "v": {
+          "n": 52769,
+          "bias": -0.18340089528391867,
+          "rmse": 1.9025562780029337,
+          "correlation": 0.9993190841434285
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": 9.65150645012207e-09,
+          "rmse": 4.260659879231636e-06,
+          "correlation": 0.9902245199486847
+        }
+      },
+      "accepted_tracking_diagnostics": {
+        "tie_points": 27272,
+        "normalized_correlation_p10_p50_p90": [
+          0.5971128207035353,
+          0.7762702054384316,
+          0.8883679951619503
+        ],
+        "residual_advection_correction_rms_m_s": 4.485271258052512,
+        "note": "Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy."
+      },
+      "southern_u_peak_m_s": 159.9265702440857,
+      "provenance": {
+        "case": "2021_exact",
+        "inputs": [
+          {
+            "date": "2021-09-04",
+            "time": "07:44:15",
+            "obs_id": "ieaq13d8q",
+            "proposal": "16266",
+            "file": "ieaq13d8q_drz.fits",
+            "uri": "mast:HST/product/ieaq13d8q_drz.fits"
+          },
+          {
+            "date": "2021-09-04",
+            "time": "08:42:54",
+            "obs_id": "ieaq14daq",
+            "proposal": "16266",
+            "file": "ieaq14daq_drz.fits",
+            "uri": "mast:HST/product/ieaq14daq_drz.fits"
+          },
+          {
+            "date": "2021-09-04",
+            "time": "17:16:35",
+            "obs_id": "ieaq19ewq",
+            "proposal": "16266",
+            "file": "ieaq19ewq_drz.fits",
+            "uri": "mast:HST/product/ieaq19ewq_drz.fits"
+          },
+          {
+            "date": "2021-09-04",
+            "time": "18:19:00",
+            "obs_id": "ieaq20eyq",
+            "proposal": "16266",
+            "file": "ieaq20eyq_drz.fits",
+            "uri": "mast:HST/product/ieaq20eyq_drz.fits"
+          }
+        ],
+        "method": "ACCIV published 2020 settings; exact cases use independently navigated Table 1 images and adapted pair indices/time limits"
+      }
+    },
+    "2023_exact": {
+      "valid_fraction": 0.7754260592749617,
+      "speed_screen_rejected_fraction": 0.0,
+      "ring_speed_p95_m_s": 144.2254664607047,
+      "pass4_vs_pass5": {
+        "u": {
+          "n": 51767,
+          "bias": -0.05828470083055627,
+          "rmse": 2.1447191616739403,
+          "correlation": 0.9995844400162153
+        },
+        "v": {
+          "n": 51767,
+          "bias": -0.2996277171362838,
+          "rmse": 1.947722472146361,
+          "correlation": 0.9994395262030429
+        },
+        "zeta": {
+          "n": 51767,
+          "bias": -2.8327194440349365e-07,
+          "rmse": 3.6690720419221943e-06,
+          "correlation": 0.9921840230388099
+        }
+      },
+      "accepted_tracking_diagnostics": {
+        "tie_points": 15223,
+        "normalized_correlation_p10_p50_p90": [
+          0.5750954572072051,
+          0.7658921120172054,
+          0.8971005429940127
+        ],
+        "residual_advection_correction_rms_m_s": 4.1052651164715135,
+        "note": "Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy."
+      },
+      "southern_u_peak_m_s": 55.64713253839125,
+      "provenance": {
+        "case": "2023_exact",
+        "inputs": [
+          {
+            "date": "2023-01-06",
+            "time": "07:53:44",
+            "obs_id": "iemr59wzq",
+            "proposal": "16790",
+            "file": "iemr59wzq_drz.fits",
+            "uri": "mast:HST/product/iemr59wzq_drz.fits"
+          },
+          {
+            "date": "2023-01-06",
+            "time": "08:31:07",
+            "obs_id": "iemra9x8q",
+            "proposal": "16790",
+            "file": "iemra9x8q_drz.fits",
+            "uri": "mast:HST/product/iemra9x8q_drz.fits"
+          },
+          {
+            "date": "2023-01-06",
+            "time": "18:54:51",
+            "obs_id": "iemr62zvq",
+            "proposal": "16790",
+            "file": "iemr62zvq_drz.fits",
+            "uri": "mast:HST/product/iemr62zvq_drz.fits"
+          },
+          {
+            "date": "2023-01-06",
+            "time": "19:31:35",
+            "obs_id": "iemr62a5q",
+            "proposal": "16790",
+            "file": "iemr62a5q_drz.fits",
+            "uri": "mast:HST/product/iemr62a5q_drz.fits"
+          }
+        ],
+        "method": "ACCIV published 2020 settings; exact cases use independently navigated Table 1 images and adapted pair indices/time limits"
+      }
+    },
+    "2020_seeded": {
+      "valid_fraction": 0.9876270711088286,
+      "speed_screen_rejected_fraction": 0.0,
+      "ring_speed_p95_m_s": 143.66969055210438,
+      "pass4_vs_pass5": {
+        "u": {
+          "n": 52769,
+          "bias": -0.16248318041827328,
+          "rmse": 1.8211409611884093,
+          "correlation": 0.9997405770575745
+        },
+        "v": {
+          "n": 52769,
+          "bias": -0.12632248193491893,
+          "rmse": 1.8425953669570498,
+          "correlation": 0.9995198222611276
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": 1.6808064558671843e-07,
+          "rmse": 4.765011425654705e-06,
+          "correlation": 0.9907599888597715
+        }
+      },
+      "published2020_benchmark_interpolated": {
+        "u": {
+          "n": 52769,
+          "bias": -3.719171042150744,
+          "rmse": 10.561100268268763,
+          "correlation": 0.9922631431291772
+        },
+        "v": {
+          "n": 52769,
+          "bias": -0.5178978749472428,
+          "rmse": 8.866532446721292,
+          "correlation": 0.989044244969455
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": -4.851940157317227e-08,
+          "rmse": 1.4132991223871188e-05,
+          "correlation": 0.9180152182370086
+        }
+      },
+      "accepted_tracking_diagnostics": {
+        "tie_points": 28904,
+        "normalized_correlation_p10_p50_p90": [
+          0.6012139433915562,
+          0.791534624487529,
+          0.9125623417536244
+        ],
+        "residual_advection_correction_rms_m_s": 4.494970551651813,
+        "note": "Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy."
+      },
+      "southern_u_peak_m_s": 149.64544328594135,
+      "provenance": {
+        "method": "Independent navigation of exact four 2020 long-baseline exposures; seed constructed from published 2020 mapped images 0,1,2,3 through short ACCIV passes 1-3. No released velocity field used as seed.",
+        "purpose": "Sensitivity to initial velocity estimate; extra seed images explicitly disclosed."
+      }
+    },
+    "2020_author4": {
+      "valid_fraction": 1.0,
+      "speed_screen_rejected_fraction": 0.0,
+      "ring_speed_p95_m_s": 143.62548687802337,
+      "pass4_vs_pass5": {
+        "u": {
+          "n": 52769,
+          "bias": -0.181886215162701,
+          "rmse": 1.9235196266061174,
+          "correlation": 0.9997131461508515
+        },
+        "v": {
+          "n": 52769,
+          "bias": -0.23474189456429526,
+          "rmse": 2.0928538871552362,
+          "correlation": 0.9994046530799509
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": 9.20019233941341e-08,
+          "rmse": 4.801071503666461e-06,
+          "correlation": 0.9912857766283818
+        }
+      },
+      "published2020_benchmark_interpolated": {
+        "u": {
+          "n": 52769,
+          "bias": -3.550478791554476,
+          "rmse": 12.102633636225384,
+          "correlation": 0.9894719374141999
+        },
+        "v": {
+          "n": 52769,
+          "bias": -2.037357228218457,
+          "rmse": 9.412193440320385,
+          "correlation": 0.9880819116006697
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": -2.4839657171286423e-07,
+          "rmse": 1.540878340298342e-05,
+          "correlation": 0.9057063649272141
+        }
+      },
+      "accepted_tracking_diagnostics": {
+        "tie_points": 29616,
+        "normalized_correlation_p10_p50_p90": [
+          0.6016956115107936,
+          0.7904821009392333,
+          0.91052003828613
+        ],
+        "residual_advection_correction_rms_m_s": 4.558978156375521,
+        "note": "Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy."
+      },
+      "southern_u_peak_m_s": 146.60607276487204,
+      "provenance": {
+        "method": "Author navigation of four exact 2020 exposures (archive frames 0,1,4,5); same image-derived seed as 2020_seeded, from author frames 0,1,2,3",
+        "purpose": "Separate navigation effects from image-pair selection and initial velocity estimate; no released wind field used as seed",
+        "limitation": "Comparison changes navigation, brightness treatment, and map-grid placement together; not a pure pointing-only experiment."
+      }
+    },
+    "2023_seeded": {
+      "valid_fraction": 0.7754260592749617,
+      "speed_screen_rejected_fraction": 0.0,
+      "ring_speed_p95_m_s": 131.01190982524793,
+      "pass4_vs_pass5": {
+        "u": {
+          "n": 51767,
+          "bias": 0.25506291339241915,
+          "rmse": 2.195241947812772,
+          "correlation": 0.9994958424770599
+        },
+        "v": {
+          "n": 51767,
+          "bias": 0.32061349545904644,
+          "rmse": 1.847600979635416,
+          "correlation": 0.9993113872401521
+        },
+        "zeta": {
+          "n": 51767,
+          "bias": -3.425710771004302e-08,
+          "rmse": 3.7801586731975973e-06,
+          "correlation": 0.9889160822389522
+        }
+      },
+      "accepted_tracking_diagnostics": {
+        "tie_points": 15229,
+        "normalized_correlation_p10_p50_p90": [
+          0.57225141183794,
+          0.7526952601410435,
+          0.8918762252185966
+        ],
+        "residual_advection_correction_rms_m_s": 3.8186257720181587,
+        "note": "Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy."
+      },
+      "southern_u_peak_m_s": 78.15771005612103,
+      "provenance": {
+        "method": "Exact four Table 1 long-baseline images, initialized using early four images including two additional public exposures at 09:24 and 10:00 UTC",
+        "seed_observations": [
+          {
+            "date": "2023-01-06",
+            "time": "07:53:44",
+            "obs_id": "iemr59wzq",
+            "proposal": "16790",
+            "file": "iemr59wzq_drz.fits",
+            "uri": "mast:HST/product/iemr59wzq_drz.fits"
+          },
+          {
+            "date": "2023-01-06",
+            "time": "08:31:07",
+            "obs_id": "iemra9x8q",
+            "proposal": "16790",
+            "file": "iemra9x8q_drz.fits",
+            "uri": "mast:HST/product/iemra9x8q_drz.fits"
+          },
+          {
+            "date": "2023-01-06",
+            "time": "09:24:09.801",
+            "obs_id": "iemr60xdq",
+            "proposal": "16790",
+            "file": "iemr60xdq_drz.fits",
+            "uri": "mast:HST/product/iemr60xdq_drz.fits"
+          },
+          {
+            "date": "2023-01-06",
+            "time": "10:00:53.801",
+            "obs_id": "iemr60xnq",
+            "proposal": "16790",
+            "file": "iemr60xnq_drz.fits",
+            "uri": "mast:HST/product/iemr60xnq_drz.fits"
+          }
+        ],
+        "reason": "Post hoc sensitivity test motivated by underestimated southern zonal velocity relative to Figure 15; no published winds used as input or fitted target"
+      }
+    }
+  },
+  "map_preparation_comparison": {
+    "note": "Same image-derived initial wind and same four long-baseline exposures; changes navigation, brightness treatment and map-grid placement together, not pointing alone.",
+    "metrics": {
+      "u": {
+        "n": 52769,
+        "bias": -0.16869225057415846,
+        "rmse": 4.257927304313415,
+        "correlation": 0.9985858538071025
+      },
+      "v": {
+        "n": 52769,
+        "bias": 1.5194593532640803,
+        "rmse": 3.9646206034994464,
+        "correlation": 0.998059066174575
+      },
+      "zeta": {
+        "n": 52769,
+        "bias": 1.9987717014259275e-07,
+        "rmse": 7.652706406242121e-06,
+        "correlation": 0.9771077260612513
+      }
+    }
+  },
+  "initialization_2023_comparison": {
+    "note": "Post hoc initialization sensitivity test, motivated by the published southern wind peak; neither run uses published wind values as input. Differences are not errors against truth.",
+    "metrics": {
+      "u": {
+        "n": 52769,
+        "bias": 0.7730245810733163,
+        "rmse": 22.195871141818596,
+        "correlation": 0.9540830137914784
+      },
+      "v": {
+        "n": 52769,
+        "bias": -5.006958675725824,
+        "rmse": 15.04789844172306,
+        "correlation": 0.9807849515668041
+      },
+      "zeta": {
+        "n": 52769,
+        "bias": -2.1564784023067697e-06,
+        "rmse": 1.6690456734270916e-05,
+        "correlation": 0.8191187305189422
+      }
+    }
+  }
+}

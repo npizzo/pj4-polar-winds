@@ -1,0 +1,552 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hubble Great Red Spot — Figure 15 reconstruction</title><style>body{background:#f1f3f1;color:#18343c;font:17px/1.65 system-ui;margin:0}main{max-width:1120px;margin:auto;padding:40px 22px}h1{font-size:clamp(32px,5vw,52px);line-height:1.1}h2{font-size:25px}a{color:#066a7e}section{background:white;border:1px solid #d0dcd9;border-radius:12px;padding:22px;margin:28px 0}img{width:100%;height:auto}.status{background:#fff0d2;border-left:5px solid #ad721c;padding:18px 22px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #d9e1df;padding:8px;text-align:left}.scroll{overflow:auto}footer{font-size:14px;color:#4f6870}code{overflow-wrap:anywhere}nav{display:flex;gap:20px;flex-wrap:wrap}details{margin:16px 0}summary{cursor:pointer;font-weight:600}</style><main><nav><a href="../">Polar winds report</a><a href="../grs/">JIRAM GRS gallery</a></nav><p>HUBBLE · WFC3 F631N · COMPUTED ON UNITY</p><h1>Great Red Spot:<br>reconstructing Figure 15</h1>
+<div class="status"><strong>Exploratory reconstruction — not an exact reproduction.</strong><p>The exact twelve Hubble exposures in Harkett et al. Table 1 were recovered from MAST. The authors’ finished 2021/2023 wind fields and Figure 15 plotting code were not found in the linked archive. The new fields below use independent image navigation and ACCIV. Their uncertainty has not been established at the level claimed for the published figure.</p></div>
+<p>The comparison target is <a href="https://arxiv.org/html/2410.02468v1#S5.F15">Harkett et al. (2024), Figure 15</a>. Each epoch is shifted to put the GRS at 301°W; the two central cuts pass through −22.5° planetographic latitude. All downloads, scientific processing, and plotting were performed on Unity.</p><p class="status"><strong>2023 sensitivity check:</strong> the southern central-cut wind peak is 55.6 m/s in the baseline and 78.2 m/s with additional initialization images, versus approximately 130 m/s read visually from the published figure. This remains a reconstruction to evaluate, not a validated replacement for the author field.</p><section><h2>Baseline comparison: public 2020 benchmark and independent 2021/2023 fields</h2><a href="figure15-best-available.png"><img loading="lazy" src="figure15-best-available.png" alt="Baseline comparison: public 2020 benchmark and independent 2021/2023 fields"></a><p>The 2020 panel reruns the released eight-image inputs and settings; the 2021/2023 panels use independent navigation of the four listed exposures per date. This is a mixed-provenance comparison, not an exact reproduction of all three published panels. ACCIV follows cloud displacements across short pairs and approximately one Jupiter rotation. These maps show −ζ to match the published color polarity; conventional outward-positive relative vorticity ζ is positive for a southern anticyclone. Blank cells fail the image-coverage or speed screen. These screens do not establish statistical confidence. The profiles show eastward u along the north–south cut and northward v along the east–west cut.</p><p><a href="figure15-best-available.pdf">Download PDF</a></p></section><section><h2>Published Figure 15 — reference</h2><a href="figure15-published.png"><img loading="lazy" src="figure15-published.png" alt="Published Figure 15 — reference"></a><p>Original figure by Harkett et al. (2024), from the author-accepted manuscript. This image is a comparison target, not an output of our calculation.</p></section><section><h2>Public 2020 wind field: vorticity and central profiles</h2><a href="reference2020.png"><img loading="lazy" src="reference2020.png" alt="Public 2020 wind field: vorticity and central profiles"></a><p>Recomputed from the released MAST GRS-WFC3 numerical velocities, using the oblate-spheroid metric. This plot uses conventional physical ζ. The released input/configuration bundle uses eight images and different pair selections from the four listed in Harkett Table 1, so it is a benchmark rather than a guaranteed copy of the exact Figure 15 processing.</p><p><a href="reference2020.pdf">Download PDF</a></p></section><section><h2>2020 numerical benchmark</h2><p>Comparison with the released ACCIV velocity field inside a fixed ellipse around the GRS, using the common image coverage. The numerical benchmark includes speeds rejected by the display screen, so extreme errors are not hidden by that screen. The independent-navigation case is interpolated onto matching geographical locations. These are differences between products, not absolute errors against atmospheric truth. <a href="reference-reproduction-audit.json">Independent file and array-equality audit</a>.</p><div class="scroll"><table><tr><th>Input / processing</th><th>u RMSE (m/s)</th><th>v RMSE (m/s)</th><th>ζ RMSE (s⁻¹)</th><th>ζ correlation</th></tr><tr><td>Published 2020 maps and settings</td><td>0.00</td><td>0.00</td><td>0</td><td>1.000</td></tr><tr><td>Independent navigation, four exact 2020 exposures</td><td>27.72</td><td>48.06</td><td>3.4e-05</td><td>0.486</td></tr><tr><td>Independent navigation, extra public images used to initialize tracking</td><td>10.56</td><td>8.87</td><td>1.4e-05</td><td>0.918</td></tr><tr><td>Author navigation, same four long-separation exposures and same image-derived seed</td><td>12.10</td><td>9.41</td><td>1.5e-05</td><td>0.906</td></tr></table></div></section><section><h2>What was checked</h2><p>A separate ACCIV run uses the published 2020 image maps and settings. The numerical benchmark and pass-to-pass changes are provided below. A separate 2020 sensitivity run initializes the same four independently navigated long-separation images using winds calculated from the additional public 2020 image maps. It does not use the released velocity product as its initial condition. Agreement between iterations measures convergence, not independence or physical accuracy. The numerical report also records accepted image-match correlations and residual advection corrections. These depend on which tracks survive selection and are not complete velocity uncertainties.</p><details><summary>Full numerical comparison</summary><pre style="overflow:auto;font-size:12px">{
+  &quot;method&quot;: &quot;ACCIV; author 2020 configurations, adapted input pairs for independently navigated exact Table 1 exposures&quot;,
+  &quot;status&quot;: &quot;Exploratory reconstruction; 2021/2023 author fields unavailable for numerical comparison&quot;,
+  &quot;epochs&quot;: {
+    &quot;2020_reference&quot;: {
+      &quot;valid_fraction&quot;: 1.0,
+      &quot;speed_screen_rejected_fraction&quot;: 0.0,
+      &quot;ring_speed_p95_m_s&quot;: 143.94264833194146,
+      &quot;pass4_vs_pass5&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.2954232586044165,
+          &quot;rmse&quot;: 1.7101369867466178,
+          &quot;correlation&quot;: 0.9997745184891438
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.15377648479362252,
+          &quot;rmse&quot;: 1.3792615334498692,
+          &quot;correlation&quot;: 0.9997360263648096
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -1.3380348107078995e-07,
+          &quot;rmse&quot;: 3.998204370743116e-06,
+          &quot;correlation&quot;: 0.9935327152337766
+        }
+      },
+      &quot;published2020_benchmark&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: 0.0,
+          &quot;rmse&quot;: 0.0,
+          &quot;correlation&quot;: 1.0
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: 0.0,
+          &quot;rmse&quot;: 0.0,
+          &quot;correlation&quot;: 1.0
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: 0.0,
+          &quot;rmse&quot;: 0.0,
+          &quot;correlation&quot;: 1.0
+        }
+      },
+      &quot;accepted_tracking_diagnostics&quot;: {
+        &quot;tie_points&quot;: 35568,
+        &quot;normalized_correlation_p10_p50_p90&quot;: [
+          0.6084342203359568,
+          0.8016933207500696,
+          0.9357093473170964
+        ],
+        &quot;residual_advection_correction_rms_m_s&quot;: 3.7296343305654314,
+        &quot;note&quot;: &quot;Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy.&quot;
+      },
+      &quot;southern_u_peak_m_s&quot;: 152.2827013745485,
+      &quot;provenance&quot;: {
+        &quot;case&quot;: &quot;2020_reference&quot;,
+        &quot;inputs&quot;: &quot;Published 2020 navigation and settings&quot;,
+        &quot;method&quot;: &quot;ACCIV published 2020 settings; exact cases use independently navigated Table 1 images and adapted pair indices/time limits&quot;
+      }
+    },
+    &quot;2020_exact&quot;: {
+      &quot;valid_fraction&quot;: 0.987346613197548,
+      &quot;speed_screen_rejected_fraction&quot;: 0.0002804579112806,
+      &quot;ring_speed_p95_m_s&quot;: 145.4606238141141,
+      &quot;pass4_vs_pass5&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.04173944889268475,
+          &quot;rmse&quot;: 2.2332133140126857,
+          &quot;correlation&quot;: 0.999540391985657
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.42266792052433133,
+          &quot;rmse&quot;: 2.443098149353992,
+          &quot;correlation&quot;: 0.9987409004622385
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -1.544655487047495e-07,
+          &quot;rmse&quot;: 4.171614403757638e-06,
+          &quot;correlation&quot;: 0.9913997754302494
+        }
+      },
+      &quot;published2020_benchmark_interpolated&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -2.6900926023916427,
+          &quot;rmse&quot;: 27.715627281007322,
+          &quot;correlation&quot;: 0.9368771006342084
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: 21.74475300844348,
+          &quot;rmse&quot;: 48.06098850472431,
+          &quot;correlation&quot;: 0.7011938972758983
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -3.919471421837312e-06,
+          &quot;rmse&quot;: 3.3980154121797305e-05,
+          &quot;correlation&quot;: 0.48588157691086775
+        }
+      },
+      &quot;accepted_tracking_diagnostics&quot;: {
+        &quot;tie_points&quot;: 15279,
+        &quot;normalized_correlation_p10_p50_p90&quot;: [
+          0.5789533222562828,
+          0.7460888596662649,
+          0.9067310994777412
+        ],
+        &quot;residual_advection_correction_rms_m_s&quot;: 4.781325129352829,
+        &quot;note&quot;: &quot;Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy.&quot;
+      },
+      &quot;southern_u_peak_m_s&quot;: 117.42184138551005,
+      &quot;provenance&quot;: {
+        &quot;case&quot;: &quot;2020_exact&quot;,
+        &quot;inputs&quot;: [
+          {
+            &quot;date&quot;: &quot;2020-09-20&quot;,
+            &quot;time&quot;: &quot;02:59:28&quot;,
+            &quot;obs_id&quot;: &quot;ie0l52eaq&quot;,
+            &quot;proposal&quot;: &quot;15929&quot;,
+            &quot;file&quot;: &quot;ie0l52eaq_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/ie0l52eaq_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2020-09-20&quot;,
+            &quot;time&quot;: &quot;03:12:41&quot;,
+            &quot;obs_id&quot;: &quot;ie0ld2edq&quot;,
+            &quot;proposal&quot;: &quot;15929&quot;,
+            &quot;file&quot;: &quot;ie0ld2edq_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/ie0ld2edq_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2020-09-20&quot;,
+            &quot;time&quot;: &quot;12:30:58&quot;,
+            &quot;obs_id&quot;: &quot;ie0l54g2q&quot;,
+            &quot;proposal&quot;: &quot;15929&quot;,
+            &quot;file&quot;: &quot;ie0l54g2q_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/ie0l54g2q_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2020-09-20&quot;,
+            &quot;time&quot;: &quot;12:57:42&quot;,
+            &quot;obs_id&quot;: &quot;ie0l54g9q&quot;,
+            &quot;proposal&quot;: &quot;15929&quot;,
+            &quot;file&quot;: &quot;ie0l54g9q_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/ie0l54g9q_drz.fits&quot;
+          }
+        ],
+        &quot;method&quot;: &quot;ACCIV published 2020 settings; exact cases use independently navigated Table 1 images and adapted pair indices/time limits&quot;
+      }
+    },
+    &quot;2021_exact&quot;: {
+      &quot;valid_fraction&quot;: 1.0,
+      &quot;speed_screen_rejected_fraction&quot;: 0.0,
+      &quot;ring_speed_p95_m_s&quot;: 146.68259434821255,
+      &quot;pass4_vs_pass5&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.3179264950883287,
+          &quot;rmse&quot;: 2.0088148160332326,
+          &quot;correlation&quot;: 0.9996655851091016
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.18340089528391867,
+          &quot;rmse&quot;: 1.9025562780029337,
+          &quot;correlation&quot;: 0.9993190841434285
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: 9.65150645012207e-09,
+          &quot;rmse&quot;: 4.260659879231636e-06,
+          &quot;correlation&quot;: 0.9902245199486847
+        }
+      },
+      &quot;accepted_tracking_diagnostics&quot;: {
+        &quot;tie_points&quot;: 27272,
+        &quot;normalized_correlation_p10_p50_p90&quot;: [
+          0.5971128207035353,
+          0.7762702054384316,
+          0.8883679951619503
+        ],
+        &quot;residual_advection_correction_rms_m_s&quot;: 4.485271258052512,
+        &quot;note&quot;: &quot;Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy.&quot;
+      },
+      &quot;southern_u_peak_m_s&quot;: 159.9265702440857,
+      &quot;provenance&quot;: {
+        &quot;case&quot;: &quot;2021_exact&quot;,
+        &quot;inputs&quot;: [
+          {
+            &quot;date&quot;: &quot;2021-09-04&quot;,
+            &quot;time&quot;: &quot;07:44:15&quot;,
+            &quot;obs_id&quot;: &quot;ieaq13d8q&quot;,
+            &quot;proposal&quot;: &quot;16266&quot;,
+            &quot;file&quot;: &quot;ieaq13d8q_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/ieaq13d8q_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2021-09-04&quot;,
+            &quot;time&quot;: &quot;08:42:54&quot;,
+            &quot;obs_id&quot;: &quot;ieaq14daq&quot;,
+            &quot;proposal&quot;: &quot;16266&quot;,
+            &quot;file&quot;: &quot;ieaq14daq_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/ieaq14daq_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2021-09-04&quot;,
+            &quot;time&quot;: &quot;17:16:35&quot;,
+            &quot;obs_id&quot;: &quot;ieaq19ewq&quot;,
+            &quot;proposal&quot;: &quot;16266&quot;,
+            &quot;file&quot;: &quot;ieaq19ewq_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/ieaq19ewq_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2021-09-04&quot;,
+            &quot;time&quot;: &quot;18:19:00&quot;,
+            &quot;obs_id&quot;: &quot;ieaq20eyq&quot;,
+            &quot;proposal&quot;: &quot;16266&quot;,
+            &quot;file&quot;: &quot;ieaq20eyq_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/ieaq20eyq_drz.fits&quot;
+          }
+        ],
+        &quot;method&quot;: &quot;ACCIV published 2020 settings; exact cases use independently navigated Table 1 images and adapted pair indices/time limits&quot;
+      }
+    },
+    &quot;2023_exact&quot;: {
+      &quot;valid_fraction&quot;: 0.7754260592749617,
+      &quot;speed_screen_rejected_fraction&quot;: 0.0,
+      &quot;ring_speed_p95_m_s&quot;: 144.2254664607047,
+      &quot;pass4_vs_pass5&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 51767,
+          &quot;bias&quot;: -0.05828470083055627,
+          &quot;rmse&quot;: 2.1447191616739403,
+          &quot;correlation&quot;: 0.9995844400162153
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 51767,
+          &quot;bias&quot;: -0.2996277171362838,
+          &quot;rmse&quot;: 1.947722472146361,
+          &quot;correlation&quot;: 0.9994395262030429
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 51767,
+          &quot;bias&quot;: -2.8327194440349365e-07,
+          &quot;rmse&quot;: 3.6690720419221943e-06,
+          &quot;correlation&quot;: 0.9921840230388099
+        }
+      },
+      &quot;accepted_tracking_diagnostics&quot;: {
+        &quot;tie_points&quot;: 15223,
+        &quot;normalized_correlation_p10_p50_p90&quot;: [
+          0.5750954572072051,
+          0.7658921120172054,
+          0.8971005429940127
+        ],
+        &quot;residual_advection_correction_rms_m_s&quot;: 4.1052651164715135,
+        &quot;note&quot;: &quot;Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy.&quot;
+      },
+      &quot;southern_u_peak_m_s&quot;: 55.64713253839125,
+      &quot;provenance&quot;: {
+        &quot;case&quot;: &quot;2023_exact&quot;,
+        &quot;inputs&quot;: [
+          {
+            &quot;date&quot;: &quot;2023-01-06&quot;,
+            &quot;time&quot;: &quot;07:53:44&quot;,
+            &quot;obs_id&quot;: &quot;iemr59wzq&quot;,
+            &quot;proposal&quot;: &quot;16790&quot;,
+            &quot;file&quot;: &quot;iemr59wzq_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/iemr59wzq_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2023-01-06&quot;,
+            &quot;time&quot;: &quot;08:31:07&quot;,
+            &quot;obs_id&quot;: &quot;iemra9x8q&quot;,
+            &quot;proposal&quot;: &quot;16790&quot;,
+            &quot;file&quot;: &quot;iemra9x8q_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/iemra9x8q_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2023-01-06&quot;,
+            &quot;time&quot;: &quot;18:54:51&quot;,
+            &quot;obs_id&quot;: &quot;iemr62zvq&quot;,
+            &quot;proposal&quot;: &quot;16790&quot;,
+            &quot;file&quot;: &quot;iemr62zvq_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/iemr62zvq_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2023-01-06&quot;,
+            &quot;time&quot;: &quot;19:31:35&quot;,
+            &quot;obs_id&quot;: &quot;iemr62a5q&quot;,
+            &quot;proposal&quot;: &quot;16790&quot;,
+            &quot;file&quot;: &quot;iemr62a5q_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/iemr62a5q_drz.fits&quot;
+          }
+        ],
+        &quot;method&quot;: &quot;ACCIV published 2020 settings; exact cases use independently navigated Table 1 images and adapted pair indices/time limits&quot;
+      }
+    },
+    &quot;2020_seeded&quot;: {
+      &quot;valid_fraction&quot;: 0.9876270711088286,
+      &quot;speed_screen_rejected_fraction&quot;: 0.0,
+      &quot;ring_speed_p95_m_s&quot;: 143.66969055210438,
+      &quot;pass4_vs_pass5&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.16248318041827328,
+          &quot;rmse&quot;: 1.8211409611884093,
+          &quot;correlation&quot;: 0.9997405770575745
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.12632248193491893,
+          &quot;rmse&quot;: 1.8425953669570498,
+          &quot;correlation&quot;: 0.9995198222611276
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: 1.6808064558671843e-07,
+          &quot;rmse&quot;: 4.765011425654705e-06,
+          &quot;correlation&quot;: 0.9907599888597715
+        }
+      },
+      &quot;published2020_benchmark_interpolated&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -3.719171042150744,
+          &quot;rmse&quot;: 10.561100268268763,
+          &quot;correlation&quot;: 0.9922631431291772
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.5178978749472428,
+          &quot;rmse&quot;: 8.866532446721292,
+          &quot;correlation&quot;: 0.989044244969455
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -4.851940157317227e-08,
+          &quot;rmse&quot;: 1.4132991223871188e-05,
+          &quot;correlation&quot;: 0.9180152182370086
+        }
+      },
+      &quot;accepted_tracking_diagnostics&quot;: {
+        &quot;tie_points&quot;: 28904,
+        &quot;normalized_correlation_p10_p50_p90&quot;: [
+          0.6012139433915562,
+          0.791534624487529,
+          0.9125623417536244
+        ],
+        &quot;residual_advection_correction_rms_m_s&quot;: 4.494970551651813,
+        &quot;note&quot;: &quot;Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy.&quot;
+      },
+      &quot;southern_u_peak_m_s&quot;: 149.64544328594135,
+      &quot;provenance&quot;: {
+        &quot;method&quot;: &quot;Independent navigation of exact four 2020 long-baseline exposures; seed constructed from published 2020 mapped images 0,1,2,3 through short ACCIV passes 1-3. No released velocity field used as seed.&quot;,
+        &quot;purpose&quot;: &quot;Sensitivity to initial velocity estimate; extra seed images explicitly disclosed.&quot;
+      }
+    },
+    &quot;2020_author4&quot;: {
+      &quot;valid_fraction&quot;: 1.0,
+      &quot;speed_screen_rejected_fraction&quot;: 0.0,
+      &quot;ring_speed_p95_m_s&quot;: 143.62548687802337,
+      &quot;pass4_vs_pass5&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.181886215162701,
+          &quot;rmse&quot;: 1.9235196266061174,
+          &quot;correlation&quot;: 0.9997131461508515
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -0.23474189456429526,
+          &quot;rmse&quot;: 2.0928538871552362,
+          &quot;correlation&quot;: 0.9994046530799509
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: 9.20019233941341e-08,
+          &quot;rmse&quot;: 4.801071503666461e-06,
+          &quot;correlation&quot;: 0.9912857766283818
+        }
+      },
+      &quot;published2020_benchmark_interpolated&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -3.550478791554476,
+          &quot;rmse&quot;: 12.102633636225384,
+          &quot;correlation&quot;: 0.9894719374141999
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -2.037357228218457,
+          &quot;rmse&quot;: 9.412193440320385,
+          &quot;correlation&quot;: 0.9880819116006697
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 52769,
+          &quot;bias&quot;: -2.4839657171286423e-07,
+          &quot;rmse&quot;: 1.540878340298342e-05,
+          &quot;correlation&quot;: 0.9057063649272141
+        }
+      },
+      &quot;accepted_tracking_diagnostics&quot;: {
+        &quot;tie_points&quot;: 29616,
+        &quot;normalized_correlation_p10_p50_p90&quot;: [
+          0.6016956115107936,
+          0.7904821009392333,
+          0.91052003828613
+        ],
+        &quot;residual_advection_correction_rms_m_s&quot;: 4.558978156375521,
+        &quot;note&quot;: &quot;Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy.&quot;
+      },
+      &quot;southern_u_peak_m_s&quot;: 146.60607276487204,
+      &quot;provenance&quot;: {
+        &quot;method&quot;: &quot;Author navigation of four exact 2020 exposures (archive frames 0,1,4,5); same image-derived seed as 2020_seeded, from author frames 0,1,2,3&quot;,
+        &quot;purpose&quot;: &quot;Separate navigation effects from image-pair selection and initial velocity estimate; no released wind field used as seed&quot;,
+        &quot;limitation&quot;: &quot;Comparison changes navigation, brightness treatment, and map-grid placement together; not a pure pointing-only experiment.&quot;
+      }
+    },
+    &quot;2023_seeded&quot;: {
+      &quot;valid_fraction&quot;: 0.7754260592749617,
+      &quot;speed_screen_rejected_fraction&quot;: 0.0,
+      &quot;ring_speed_p95_m_s&quot;: 131.01190982524793,
+      &quot;pass4_vs_pass5&quot;: {
+        &quot;u&quot;: {
+          &quot;n&quot;: 51767,
+          &quot;bias&quot;: 0.25506291339241915,
+          &quot;rmse&quot;: 2.195241947812772,
+          &quot;correlation&quot;: 0.9994958424770599
+        },
+        &quot;v&quot;: {
+          &quot;n&quot;: 51767,
+          &quot;bias&quot;: 0.32061349545904644,
+          &quot;rmse&quot;: 1.847600979635416,
+          &quot;correlation&quot;: 0.9993113872401521
+        },
+        &quot;zeta&quot;: {
+          &quot;n&quot;: 51767,
+          &quot;bias&quot;: -3.425710771004302e-08,
+          &quot;rmse&quot;: 3.7801586731975973e-06,
+          &quot;correlation&quot;: 0.9889160822389522
+        }
+      },
+      &quot;accepted_tracking_diagnostics&quot;: {
+        &quot;tie_points&quot;: 15229,
+        &quot;normalized_correlation_p10_p50_p90&quot;: [
+          0.57225141183794,
+          0.7526952601410435,
+          0.8918762252185966
+        ],
+        &quot;residual_advection_correction_rms_m_s&quot;: 3.8186257720181587,
+        &quot;note&quot;: &quot;Accepted tie points in a fixed ellipse on midpoint-advected images; selection-dependent and spatially correlated. Residual correction is not total velocity uncertainty or independent accuracy.&quot;
+      },
+      &quot;southern_u_peak_m_s&quot;: 78.15771005612103,
+      &quot;provenance&quot;: {
+        &quot;method&quot;: &quot;Exact four Table 1 long-baseline images, initialized using early four images including two additional public exposures at 09:24 and 10:00 UTC&quot;,
+        &quot;seed_observations&quot;: [
+          {
+            &quot;date&quot;: &quot;2023-01-06&quot;,
+            &quot;time&quot;: &quot;07:53:44&quot;,
+            &quot;obs_id&quot;: &quot;iemr59wzq&quot;,
+            &quot;proposal&quot;: &quot;16790&quot;,
+            &quot;file&quot;: &quot;iemr59wzq_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/iemr59wzq_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2023-01-06&quot;,
+            &quot;time&quot;: &quot;08:31:07&quot;,
+            &quot;obs_id&quot;: &quot;iemra9x8q&quot;,
+            &quot;proposal&quot;: &quot;16790&quot;,
+            &quot;file&quot;: &quot;iemra9x8q_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/iemra9x8q_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2023-01-06&quot;,
+            &quot;time&quot;: &quot;09:24:09.801&quot;,
+            &quot;obs_id&quot;: &quot;iemr60xdq&quot;,
+            &quot;proposal&quot;: &quot;16790&quot;,
+            &quot;file&quot;: &quot;iemr60xdq_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/iemr60xdq_drz.fits&quot;
+          },
+          {
+            &quot;date&quot;: &quot;2023-01-06&quot;,
+            &quot;time&quot;: &quot;10:00:53.801&quot;,
+            &quot;obs_id&quot;: &quot;iemr60xnq&quot;,
+            &quot;proposal&quot;: &quot;16790&quot;,
+            &quot;file&quot;: &quot;iemr60xnq_drz.fits&quot;,
+            &quot;uri&quot;: &quot;mast:HST/product/iemr60xnq_drz.fits&quot;
+          }
+        ],
+        &quot;reason&quot;: &quot;Post hoc sensitivity test motivated by underestimated southern zonal velocity relative to Figure 15; no published winds used as input or fitted target&quot;
+      }
+    }
+  },
+  &quot;map_preparation_comparison&quot;: {
+    &quot;note&quot;: &quot;Same image-derived initial wind and same four long-baseline exposures; changes navigation, brightness treatment and map-grid placement together, not pointing alone.&quot;,
+    &quot;metrics&quot;: {
+      &quot;u&quot;: {
+        &quot;n&quot;: 52769,
+        &quot;bias&quot;: -0.16869225057415846,
+        &quot;rmse&quot;: 4.257927304313415,
+        &quot;correlation&quot;: 0.9985858538071025
+      },
+      &quot;v&quot;: {
+        &quot;n&quot;: 52769,
+        &quot;bias&quot;: 1.5194593532640803,
+        &quot;rmse&quot;: 3.9646206034994464,
+        &quot;correlation&quot;: 0.998059066174575
+      },
+      &quot;zeta&quot;: {
+        &quot;n&quot;: 52769,
+        &quot;bias&quot;: 1.9987717014259275e-07,
+        &quot;rmse&quot;: 7.652706406242121e-06,
+        &quot;correlation&quot;: 0.9771077260612513
+      }
+    }
+  },
+  &quot;initialization_2023_comparison&quot;: {
+    &quot;note&quot;: &quot;Post hoc initialization sensitivity test, motivated by the published southern wind peak; neither run uses published wind values as input. Differences are not errors against truth.&quot;,
+    &quot;metrics&quot;: {
+      &quot;u&quot;: {
+        &quot;n&quot;: 52769,
+        &quot;bias&quot;: 0.7730245810733163,
+        &quot;rmse&quot;: 22.195871141818596,
+        &quot;correlation&quot;: 0.9540830137914784
+      },
+      &quot;v&quot;: {
+        &quot;n&quot;: 52769,
+        &quot;bias&quot;: -5.006958675725824,
+        &quot;rmse&quot;: 15.04789844172306,
+        &quot;correlation&quot;: 0.9807849515668041
+      },
+      &quot;zeta&quot;: {
+        &quot;n&quot;: 52769,
+        &quot;bias&quot;: -2.1564784023067697e-06,
+        &quot;rmse&quot;: 1.6690456734270916e-05,
+        &quot;correlation&quot;: 0.8191187305189422
+      }
+    }
+  }
+}</pre></details><p>The earlier short-pair affine tests failed to recover sufficiently consistent vorticity, especially in January 2023. Those results were not promoted as a reproduction. Synthetic translation/rotation tests passed, but they cannot validate real image navigation or cloud evolution.</p><p><a href="short-pair-benchmark.json">Short-pair benchmark</a> · <a href="navigation-check.json">Navigation comparison</a> · <a href="synthetic-controls.json">Synthetic controls</a></p></section><details><summary>Independent four-exposure reconstruction and initialization test</summary><section><h2>Four listed exposures per date: independent navigation</h2><a href="figure15-acciv.png"><img loading="lazy" src="figure15-acciv.png" alt="Four listed exposures per date: independent navigation"></a><p>This preserves the poor 2020 reconstruction rather than replacing it silently. The published-input benchmark and this independent case answer different validation questions.</p></section><section><h2>2020 initialization sensitivity</h2><a href="figure15-seeded.png"><img loading="lazy" src="figure15-seeded.png" alt="2020 initialization sensitivity"></a><p>Only the 2020 initial wind estimate changes here: it is calculated from additional public image maps. The 2021/2023 fields are unchanged. This is not an independent validation of those newer fields.</p></section><section><h2>2023 initialization sensitivity</h2><a href="figure15-2023-seeded.png"><img loading="lazy" src="figure15-2023-seeded.png" alt="2023 initialization sensitivity"></a><p>The four long-baseline exposures are unchanged. The initial wind is calculated using two additional early exposures (09:24 and 10:00 UTC), together with the first two Table 1 exposures. This post hoc test was motivated by the underestimated southern wind peak in the initial reconstruction. No published wind values were used as inputs or fitted targets. A changed solution demonstrates sensitivity, not independent validation.</p></section></details><section><h2>2023 southern-wind check</h2><p>Along 301°W between −28° and −23° latitude, the initial reconstruction peaks at 55.6 m/s; the additional-image initialization gives 78.2 m/s. The published Figure 15 peak is approximately 130 m/s by visual reading, not digitized ground truth. This comparison tests a specific discrepancy; it does not establish a complete error budget.</p></section><section><h2>Vorticity–strain distributions and divergence</h2><a href="kinematics_joint_pdf.png"><img loading="lazy" src="kinematics_joint_pdf.png" alt="Vorticity–strain distributions and divergence"></a><p>Following the diagnostic in <a href="https://doi.org/10.1038/s41561-026-01943-0">Lenain et al. (2026), GOFLOW</a>, the upper panels show an area-weighted joint PDF, with contours of conditional mean divergence; the lower panels reverse the color/contour roles. The plots use a common GRS ellipse and common valid coverage. Here ζ/f is positive for cyclonic motion, strain is divided by |f|, and positive divergence/|f| denotes expansion. Bins with fewer than 25 sampled grid cells are suppressed for conditional means; cells are spatially correlated and are not independent samples. Dashed lines mark strain = |vorticity|. These are diagnostics of the reconstructed fields, not evidence that their divergent motions are atmospheric. <a href="kinematics_summary.json">Numerical definitions, checks and statistics</a>.</p><p><a href="kinematics_joint_pdf.pdf">Download PDF</a></p></section><section><h2>The exact twelve input exposures</h2><a href="input-maps.png"><img loading="lazy" src="input-maps.png" alt="The exact twelve input exposures"></a><p>Independently navigated F631N images. Longitude is System III west; latitude is planetographic. Illumination, limb foreshortening, satellite contamination, and navigation differences affect usable coverage.</p></section><section><h2>Recovered observations</h2><p>The manifest contains twelve exact Table 1 exposures and two additional 2023 initialization exposures. All are four-second WFC3 F631N exposures. Links retrieve the calibrated, distortion-corrected images from MAST. <a href="observations.csv">CSV manifest</a> · <a href="observations.json">Checksums and source links</a></p><div class="scroll"><table><tr><th>Date</th><th>UTC</th><th>Observation ID</th><th>HST proposal</th><th>Role</th></tr><tr><td>2020-09-20</td><td>02:59:28</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ie0l52eaq_drz.fits">ie0l52eaq</a></td><td>15929</td><td>Exact Table 1 exposure</td></tr><tr><td>2020-09-20</td><td>03:12:41</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ie0ld2edq_drz.fits">ie0ld2edq</a></td><td>15929</td><td>Exact Table 1 exposure</td></tr><tr><td>2020-09-20</td><td>12:30:58</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ie0l54g2q_drz.fits">ie0l54g2q</a></td><td>15929</td><td>Exact Table 1 exposure</td></tr><tr><td>2020-09-20</td><td>12:57:42</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ie0l54g9q_drz.fits">ie0l54g9q</a></td><td>15929</td><td>Exact Table 1 exposure</td></tr><tr><td>2021-09-04</td><td>07:44:15</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ieaq13d8q_drz.fits">ieaq13d8q</a></td><td>16266</td><td>Exact Table 1 exposure</td></tr><tr><td>2021-09-04</td><td>08:42:54</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ieaq14daq_drz.fits">ieaq14daq</a></td><td>16266</td><td>Exact Table 1 exposure</td></tr><tr><td>2021-09-04</td><td>17:16:35</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ieaq19ewq_drz.fits">ieaq19ewq</a></td><td>16266</td><td>Exact Table 1 exposure</td></tr><tr><td>2021-09-04</td><td>18:19:00</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ieaq20eyq_drz.fits">ieaq20eyq</a></td><td>16266</td><td>Exact Table 1 exposure</td></tr><tr><td>2023-01-06</td><td>07:53:44</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/iemr59wzq_drz.fits">iemr59wzq</a></td><td>16790</td><td>Exact Table 1 exposure</td></tr><tr><td>2023-01-06</td><td>08:31:07</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/iemra9x8q_drz.fits">iemra9x8q</a></td><td>16790</td><td>Exact Table 1 exposure</td></tr><tr><td>2023-01-06</td><td>18:54:51</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/iemr62zvq_drz.fits">iemr62zvq</a></td><td>16790</td><td>Exact Table 1 exposure</td></tr><tr><td>2023-01-06</td><td>19:31:35</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/iemr62a5q_drz.fits">iemr62a5q</a></td><td>16790</td><td>Exact Table 1 exposure</td></tr><tr><td>2023-01-06</td><td>09:24:09.801</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/iemr60xdq_drz.fits">iemr60xdq</a></td><td>16790</td><td>Additional 2023 initialization exposure</td></tr><tr><td>2023-01-06</td><td>10:00:53.801</td><td><a href="https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/iemr60xnq_drz.fits">iemr60xnq</a></td><td>16790</td><td>Additional 2023 initialization exposure</td></tr></table></div></section><section><h2>Vorticity beyond the GRS</h2><a href="surrounding_flow.png"><img loading="lazy" src="surrounding_flow.png" alt="Vorticity beyond the GRS"></a><p>The released 2020 velocity product also covers adjacent flow. The dashed ellipse marks the benchmark region; arrows are displacements over 6,000 seconds. This plot uses physical ζ, positive for the southern anticyclone, rather than the reversed sign used to compare Figure 15. Reproducing the velocity array does not establish its physical accuracy outside the GRS; separate coverage and tracking checks are needed before interpreting those structures. <a href="surrounding_flow_summary.json">Coverage and limits</a>.</p></section><section><h2>Other regions worth measuring</h2><p><strong>Oval BA is the strongest next target.</strong> A <a href="https://doi.org/10.5061/dryad.4xgxd25qn">public archive of navigated Hubble maps</a> contains twelve observing runs from 2015–2025, including 4 September 2021. Its repeated images and embedded times make it suitable for an independent vorticity analysis. The archive was located; its numerical products have not yet been analysed here.</p><p>The GRS wake, adjoining South Equatorial Belt flow, and southern temperate vortices are also candidates where repeated-image overlap and texture support tracking. Broader coverage is available through <a href="https://archive.stsci.edu/hlsp/opal">Hubble OPAL</a>; a stitched global mosaic alone is insufficient because its pixels come from different observation times. Hubble’s polar foreshortening makes JIRAM preferable for the polar comparison.</p></section><section><h2>Numerical products</h2><ul><li><a href="2020_author4_ew.csv">2020_author4_ew.csv</a></li><li><a href="2020_author4_ns.csv">2020_author4_ns.csv</a></li><li><a href="2020_exact_ew.csv">2020_exact_ew.csv</a></li><li><a href="2020_exact_ns.csv">2020_exact_ns.csv</a></li><li><a href="2020_reference_ew.csv">2020_reference_ew.csv</a></li><li><a href="2020_reference_ns.csv">2020_reference_ns.csv</a></li><li><a href="2020_seeded_ew.csv">2020_seeded_ew.csv</a></li><li><a href="2020_seeded_ns.csv">2020_seeded_ns.csv</a></li><li><a href="2021_exact_ew.csv">2021_exact_ew.csv</a></li><li><a href="2021_exact_ns.csv">2021_exact_ns.csv</a></li><li><a href="2023_exact_ew.csv">2023_exact_ew.csv</a></li><li><a href="2023_exact_ns.csv">2023_exact_ns.csv</a></li><li><a href="2023_seeded_ew.csv">2023_seeded_ew.csv</a></li><li><a href="2023_seeded_ns.csv">2023_seeded_ns.csv</a></li><li><a href="observations.csv">observations.csv</a></li></ul><p><a href="summary.json">Method and numerical checks</a>. Full image and velocity arrays remain on Unity. The original input collection is retained in project storage; reconstruction work uses a separate Unity scratch workspace after the project quota was reached.</p></section><section><h2>Processing and storage notes</h2><p><a href="README-Hubble.txt">Data guide and limitations</a> · <a href="processing-scripts-settings.zip">Processing scripts and settings</a> · <a href="software.json">Software provenance</a></p><p>The original downloads remain in Unity project storage. New computations use a separate scratch workspace; a compact archive of the finished fields and processing files is retained in the Unity home directory. The shared project volume itself remains at its quota.</p></section><footer>Analysis: 9 December 2026. Sources: Harkett et al. (2024); MAST GRS-WFC3 (Wong et al. 2021); HST archive programs 15929, 16266 and 16790; ACCIV by Asay-Davis and collaborators. No paper uncertainty bars have been copied onto the reconstructed results. The 0.05° grid is sampling, not effective resolution; correlation windows and velocity fitting smooth the derived gradients.</footer></main></html>

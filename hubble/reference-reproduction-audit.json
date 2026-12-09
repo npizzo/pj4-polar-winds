@@ -1,0 +1,48 @@
+{
+  "distinct_resolved_paths": true,
+  "new_file_sha256": "6fa5d45c0af3338699c1b1f67257f7080a8171936e552c42242d4eeaee758d91",
+  "reference_file_sha256": "006fa6d1da60fd47622b2516abdeec1dcc23793bb7e98bb1fb151d81b2b37992",
+  "arrays": {
+    "bounds": {
+      "shape": [
+        4
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "dataX": {
+      "shape": [
+        701,
+        1101
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "dataY": {
+      "shape": [
+        701,
+        1101
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "vx": {
+      "shape": [
+        701,
+        1101
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "vy": {
+      "shape": [
+        701,
+        1101
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    }
+  },
+  "archived_reference_sha256": "006fa6d1da60fd47622b2516abdeec1dcc23793bb7e98bb1fb151d81b2b37992",
+  "reference_unchanged_from_downloaded_archive": true
+}

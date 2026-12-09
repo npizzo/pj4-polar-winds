@@ -1,0 +1,42 @@
+[
+  {
+    "obs_id": "ie0l52eaq",
+    "archive_frame": 0,
+    "ncc_unshifted": 0.8676772816012087,
+    "ncc_best": 0.9886104190451911,
+    "map_shift_pixels": [
+      0.5674844457803762,
+      2.129566332688728
+    ]
+  },
+  {
+    "obs_id": "ie0ld2edq",
+    "archive_frame": 1,
+    "ncc_unshifted": 0.9124655684604083,
+    "ncc_best": 0.9926338297065357,
+    "map_shift_pixels": [
+      0.5609436542379367,
+      1.7318539494033813
+    ]
+  },
+  {
+    "obs_id": "ie0l54g2q",
+    "archive_frame": 4,
+    "ncc_unshifted": 0.7021152560353243,
+    "ncc_best": 0.9506375070926082,
+    "map_shift_pixels": [
+      -0.22483481316992524,
+      2.7993642124548446
+    ]
+  },
+  {
+    "obs_id": "ie0l54g9q",
+    "archive_frame": 5,
+    "ncc_unshifted": 0.9575121211867589,
+    "ncc_best": 0.9704726138840851,
+    "map_shift_pixels": [
+      -0.10212189238207647,
+      0.6187612545994254
+    ]
+  }
+]

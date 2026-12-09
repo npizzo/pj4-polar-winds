@@ -1,0 +1,8 @@
+{
+  "source": "Released 2020 GRS-WFC3 images/settings rerun with numerically identical velocities",
+  "domain": "105 to 50 degrees System III west, 40 to 5 degrees south planetographic",
+  "screen": "Same common input-image coverage and speed screen as benchmark; not a confidence estimate",
+  "outside_GRS_screened_grid_cells": 701112,
+  "outside_GRS_speed_screened_rms_zeta_s_1": 2.1752285546868155e-05,
+  "limitations": "The numerical reproduction check covers the full velocity array, but physical accuracy outside the GRS is not established. Additional regional tracking/coverage validation is needed before physical interpretation."
+}

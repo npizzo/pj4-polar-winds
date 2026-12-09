@@ -1,0 +1,19 @@
+{
+  "acciv_repository": "https://github.com/xylar/acciv",
+  "acciv_commit": "ed99a5019eb66621b932456efe944f9255c7e2a5",
+  "acciv_binary_sha256": "f53a5c29a6b35f0867f39e8ae62fa863b409011519bb8a5d1cfc7d216056f0d6",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "created_utc": "2026-12-09T21:29:06.852592+00:00",
+  "originals_retained": true,
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "h5py": "3.16.0",
+    "astropy": "8.0.3",
+    "astroquery": "0.4.12",
+    "PIL": "13.0.0"
+  },
+  "acciv_build_diff": ""
+}

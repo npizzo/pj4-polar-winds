@@ -1,0 +1,48 @@
+{
+  "normalization": "local f=2*(2*pi/(9.9 hours))*sin(planetographic latitude); signed zeta/f, nonnegative strain/abs(f), divergence/abs(f)",
+  "region": "GRS-centred ellipse ((shiftlon-301)/7)^2+((lat+22.5)/4)^2<1.5; common screened coverage across displayed cases",
+  "weights": "physical surface area M*N*cos(latitude); resampled derivatives on common 0.05-degree grid",
+  "resolution": "Grid sampling is not effective resolution. ACCIV correlation windows and fitting smooth derivatives; no extra smoothing applied here.",
+  "conditional_mean": "Bins with fewer than 25 sampled grid cells are suppressed; those samples are spatially correlated, not independent observations.",
+  "reference": "https://doi.org/10.1038/s41561-026-01943-0",
+  "solid_body_check": {
+    "vorticity_max_abs_error_s_1": 6.462688575888413e-13,
+    "strain_max_s_1": 3.0556365173359183e-18,
+    "divergence_max_abs_s_1": 2.5471304919072295e-18
+  },
+  "common_area_fraction_of_ellipse": 0.9810370727066415,
+  "cases": {
+    "2020_reference": {
+      "displayed_probability_mass": 0.9999999999999999,
+      "sampled_grid_cells": 51767,
+      "area_weighted_rms_zeta_over_f": 0.3179513867796904,
+      "area_weighted_rms_divergence_over_absf": 0.09533964238873514,
+      "area_weighted_rms_strain_over_absf": 0.293084706831191,
+      "area_weighted_mean_divergence_over_absf": -0.0037888038756588556
+    },
+    "2021_exact": {
+      "displayed_probability_mass": 1.0,
+      "sampled_grid_cells": 51767,
+      "area_weighted_rms_zeta_over_f": 0.27904580636798815,
+      "area_weighted_rms_divergence_over_absf": 0.11701829852097537,
+      "area_weighted_rms_strain_over_absf": 0.26275785889195313,
+      "area_weighted_mean_divergence_over_absf": 0.010294051167762153
+    },
+    "2023_exact": {
+      "displayed_probability_mass": 0.9999999999999999,
+      "sampled_grid_cells": 51767,
+      "area_weighted_rms_zeta_over_f": 0.2717200573137939,
+      "area_weighted_rms_divergence_over_absf": 0.11921894843298914,
+      "area_weighted_rms_strain_over_absf": 0.27870373453821606,
+      "area_weighted_mean_divergence_over_absf": 0.022436716967533882
+    },
+    "2023_seeded": {
+      "displayed_probability_mass": 1.0,
+      "sampled_grid_cells": 51767,
+      "area_weighted_rms_zeta_over_f": 0.24060700991114495,
+      "area_weighted_rms_divergence_over_absf": 0.09310143689231085,
+      "area_weighted_rms_strain_over_absf": 0.2323202414267523,
+      "area_weighted_mean_divergence_over_absf": 0.022333433282341816
+    }
+  }
+}

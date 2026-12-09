@@ -1,0 +1,18 @@
+{
+  "1": {
+    "accepted": 81,
+    "tested": 81,
+    "median_error_px": 0.007409025351493449,
+    "p95_error_px": 0.01201181242914769,
+    "max_error_px": 0.01513100713689451
+  },
+  "2": {
+    "accepted": 81,
+    "tested": 81,
+    "median_error_px": 0.008282481958562422,
+    "p95_error_px": 0.0143548852034031,
+    "max_error_px": 0.01617538611126226
+  },
+  "curl_solid_body_sphere_max_error_s-1": 6.175677343508079e-12,
+  "limitations": "Ideal image transformations test numerical recovery only; they do not validate navigation, cloud evolution, or the physical resolution of the fields."
+}
