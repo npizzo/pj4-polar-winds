@@ -1,0 +1,205 @@
+{
+  "jove_scene": {
+    "id": "pj29",
+    "label": "PJ 29",
+    "source_count": 19,
+    "contributing_count": 19,
+    "time_start": "2020-09-16T01:12:02.655000Z",
+    "time_end": "2020-09-16T05:08:20.009000Z",
+    "coverage_fraction": 0.1076265266799446,
+    "width": 4096,
+    "height": 2048,
+    "rgb_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.png?layer=jiram-m",
+    "blend_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.blend.png?layer=jiram-m",
+    "preview_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.preview.png?layer=jiram-m",
+    "owner_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.owner.png?layer=jiram-m",
+    "blend_preview_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.blend.preview.png?layer=jiram-m",
+    "blend_exposure": null,
+    "boundaries_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.boundaries.png?layer=jiram-m",
+    "age_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.age.png?layer=jiram-m",
+    "local_rgb_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.local.png?layer=jiram-m",
+    "local_blend_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.local.blend.png?layer=jiram-m",
+    "local_preview_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.local.preview.png?layer=jiram-m",
+    "local_blend_preview_url": "/api/atlas/assets/22ae9c41a1cbc9beed499917/pj29.local.blend.preview.png?layer=jiram-m",
+    "source_time_basis": "earliest/latest native START_TIME; not exposure-end",
+    "native_product_count": 84
+  },
+  "atlas_pixel_deg": 0.087890625,
+  "coordinate_system": "System III west longitude, planetographic latitude; JOVE converted from planetocentric latitude",
+  "hubble_mosaic_rule": "choose valid frame with greatest emission cosine per cell; source-frame radiance normalization retained",
+  "hubble_times": [
+    {
+      "obs_id": "ie0l52eaq",
+      "midpoint_mjd": 59112.12465462815
+    },
+    {
+      "obs_id": "ie0ld2edq",
+      "midpoint_mjd": 59112.133832768144
+    },
+    {
+      "obs_id": "ie0l53ejq",
+      "midpoint_mjd": 59112.19055721815
+    },
+    {
+      "obs_id": "ie0l53epq",
+      "midpoint_mjd": 59112.20687684815
+    },
+    {
+      "obs_id": "ie0l54g2q",
+      "midpoint_mjd": 59112.52152943815
+    },
+    {
+      "obs_id": "ie0l54g9q",
+      "midpoint_mjd": 59112.54009425815
+    },
+    {
+      "obs_id": "ie0l55gbq",
+      "midpoint_mjd": 59112.587710178144
+    },
+    {
+      "obs_id": "ie0l55gkq",
+      "midpoint_mjd": 59112.61605499814
+    }
+  ],
+  "regions": {
+    "overview": {
+      "hubble_fraction": 0.9219818528676447,
+      "jiram_fraction": 0.16672055727017066,
+      "both_fraction": 0.1664763354404764,
+      "source_strip_count": 11,
+      "source_ids": [
+        1350,
+        1356,
+        1357,
+        1358,
+        1359,
+        1360,
+        1361,
+        1362,
+        1363,
+        1364,
+        1365
+      ],
+      "source_times": [
+        [
+          "2020-09-16T01:20:03.648000Z",
+          "2020-09-16T01:23:04.404000Z"
+        ],
+        [
+          "2020-09-16T04:43:45.490000Z",
+          "2020-09-16T04:44:45.754000Z"
+        ],
+        [
+          "2020-09-16T04:45:15.883000Z",
+          "2020-09-16T04:46:46.281000Z"
+        ],
+        [
+          "2020-09-16T04:47:16.413000Z",
+          "2020-09-16T04:49:16.941000Z"
+        ],
+        [
+          "2020-09-16T04:49:47.072000Z",
+          "2020-09-16T04:51:47.599000Z"
+        ],
+        [
+          "2020-09-16T04:52:17.731000Z",
+          "2020-09-16T04:53:48.126000Z"
+        ],
+        [
+          "2020-09-16T04:54:18.259000Z",
+          "2020-09-16T04:55:18.521000Z"
+        ],
+        [
+          "2020-09-16T05:01:48.236000Z",
+          "2020-09-16T05:02:48.509000Z"
+        ],
+        [
+          "2020-09-16T05:03:18.646000Z",
+          "2020-09-16T05:04:49.054000Z"
+        ],
+        [
+          "2020-09-16T05:05:19.192000Z",
+          "2020-09-16T05:06:49.600000Z"
+        ],
+        [
+          "2020-09-16T05:07:19.736000Z",
+          "2020-09-16T05:08:20.009000Z"
+        ]
+      ],
+      "mapped_source_km_per_px": [
+        20.0,
+        70.0
+      ],
+      "sampled_display_cells": 582568
+    },
+    "north": {
+      "hubble_fraction": 1.0,
+      "jiram_fraction": 0.0,
+      "both_fraction": 0.0,
+      "source_strip_count": 0,
+      "source_ids": [],
+      "source_times": [],
+      "mapped_source_km_per_px": [],
+      "sampled_display_cells": 0
+    },
+    "south": {
+      "hubble_fraction": 1.0,
+      "jiram_fraction": 0.8978851996502923,
+      "both_fraction": 0.8978851996502923,
+      "source_strip_count": 9,
+      "source_ids": [
+        1356,
+        1357,
+        1359,
+        1360,
+        1361,
+        1362,
+        1363,
+        1364,
+        1365
+      ],
+      "source_times": [
+        [
+          "2020-09-16T04:43:45.490000Z",
+          "2020-09-16T04:44:45.754000Z"
+        ],
+        [
+          "2020-09-16T04:45:15.883000Z",
+          "2020-09-16T04:46:46.281000Z"
+        ],
+        [
+          "2020-09-16T04:49:47.072000Z",
+          "2020-09-16T04:51:47.599000Z"
+        ],
+        [
+          "2020-09-16T04:52:17.731000Z",
+          "2020-09-16T04:53:48.126000Z"
+        ],
+        [
+          "2020-09-16T04:54:18.259000Z",
+          "2020-09-16T04:55:18.521000Z"
+        ],
+        [
+          "2020-09-16T05:01:48.236000Z",
+          "2020-09-16T05:02:48.509000Z"
+        ],
+        [
+          "2020-09-16T05:03:18.646000Z",
+          "2020-09-16T05:04:49.054000Z"
+        ],
+        [
+          "2020-09-16T05:05:19.192000Z",
+          "2020-09-16T05:06:49.600000Z"
+        ],
+        [
+          "2020-09-16T05:07:19.736000Z",
+          "2020-09-16T05:08:20.009000Z"
+        ]
+      ],
+      "mapped_source_km_per_px": [
+        70.0
+      ],
+      "sampled_display_cells": 404656
+    }
+  }
+}
