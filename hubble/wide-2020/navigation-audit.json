@@ -1,0 +1,522 @@
+{
+  "comparison": "Same eight exposures, exact author grid/times/geometry factors/configuration; differences include navigation, resampling, masks and brightness correction. Reference is a published product, not physical ground truth.",
+  "common_ellipse_cells": 52769,
+  "cases": {
+    "reference": {
+      "vs_reference": {
+        "u": {
+          "n": 52769,
+          "bias": 0.0,
+          "rmse": 0.0,
+          "correlation": 1.0
+        },
+        "v": {
+          "n": 52769,
+          "bias": 0.0,
+          "rmse": 0.0,
+          "correlation": 1.0
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": 0.0,
+          "rmse": 0.0,
+          "correlation": 1.0
+        }
+      },
+      "pass4_vs5": {
+        "u": {
+          "n": 52769,
+          "bias": -0.2954232586044165,
+          "rmse": 1.7101369867466178,
+          "correlation": 0.9997745184891438
+        },
+        "v": {
+          "n": 52769,
+          "bias": -0.15377648479362252,
+          "rmse": 1.3792615334498692,
+          "correlation": 0.9997360263648096
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": -1.3380348107078995e-07,
+          "rmse": 3.998204370743116e-06,
+          "correlation": 0.9935327152337766
+        }
+      },
+      "southern_u_peak_m_s": 152.2827013745485,
+      "speed_above250_fraction": 0.0,
+      "accepted_tie_points": 35568,
+      "ncc_p10_p50_p90": [
+        0.6084342203359568,
+        0.8016933207500696,
+        0.9357093473170964
+      ],
+      "residual_correction_rms_m_s": 3.7296343305654314
+    },
+    "own8": {
+      "vs_reference": {
+        "u": {
+          "n": 52769,
+          "bias": -0.07757878907511356,
+          "rmse": 2.4714299807359557,
+          "correlation": 0.9995144032110369
+        },
+        "v": {
+          "n": 52769,
+          "bias": 1.8037681073188156,
+          "rmse": 3.7816071104769016,
+          "correlation": 0.9984562733393935
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": -5.087874873796389e-08,
+          "rmse": 7.053449808460051e-06,
+          "correlation": 0.9793503996248707
+        }
+      },
+      "pass4_vs5": {
+        "u": {
+          "n": 52769,
+          "bias": -0.17697258439331953,
+          "rmse": 1.656650839481115,
+          "correlation": 0.9997834838535427
+        },
+        "v": {
+          "n": 52769,
+          "bias": -0.09909122106977974,
+          "rmse": 1.3123423778129963,
+          "correlation": 0.9997563237494604
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": -1.1358886506439201e-07,
+          "rmse": 3.95526258597123e-06,
+          "correlation": 0.9935326111334968
+        }
+      },
+      "southern_u_peak_m_s": 149.81380551823023,
+      "speed_above250_fraction": 0.0,
+      "accepted_tie_points": 34344,
+      "ncc_p10_p50_p90": [
+        0.6120589724100305,
+        0.8042596446558128,
+        0.9346451355617956
+      ],
+      "residual_correction_rms_m_s": 3.7867611218355672
+    },
+    "own8_author_seed": {
+      "vs_reference": {
+        "u": {
+          "n": 52769,
+          "bias": -0.35537404090729324,
+          "rmse": 2.9564176827577886,
+          "correlation": 0.999307843963738
+        },
+        "v": {
+          "n": 52769,
+          "bias": 1.2170481846481482,
+          "rmse": 3.9589053601257205,
+          "correlation": 0.9980161078157578
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": 5.377986033108669e-08,
+          "rmse": 6.064970124235736e-06,
+          "correlation": 0.9847170211627354
+        }
+      },
+      "pass4_vs5": {
+        "u": {
+          "n": 52769,
+          "bias": -0.13083793714504074,
+          "rmse": 1.6548663985708272,
+          "correlation": 0.9997815326284495
+        },
+        "v": {
+          "n": 52769,
+          "bias": -0.17598962357765185,
+          "rmse": 1.436675174254687,
+          "correlation": 0.9997160363776794
+        },
+        "zeta": {
+          "n": 52769,
+          "bias": -3.3395716642414774e-08,
+          "rmse": 3.870669208412162e-06,
+          "correlation": 0.9937044279580153
+        }
+      },
+      "southern_u_peak_m_s": 150.5129451108642,
+      "speed_above250_fraction": 0.0,
+      "accepted_tie_points": 34400,
+      "ncc_p10_p50_p90": [
+        0.6148542600417997,
+        0.8030835227098989,
+        0.9355511697971147
+      ],
+      "residual_correction_rms_m_s": 3.7948434017091275
+    }
+  },
+  "seed_sensitivity_same_own_maps": {
+    "u": {
+      "n": 52769,
+      "bias": 0.2777952518321796,
+      "rmse": 1.9867614463571217,
+      "correlation": 0.9996972968698634
+    },
+    "v": {
+      "n": 52769,
+      "bias": 0.5867199226706677,
+      "rmse": 4.0792270403358035,
+      "correlation": 0.9977446633288913
+    },
+    "zeta": {
+      "n": 52769,
+      "bias": -1.0465860906905057e-07,
+      "rmse": 5.263281992531346e-06,
+      "correlation": 0.9883432331297188
+    }
+  },
+  "short_seed_comparison": {
+    "u": {
+      "n": 52769,
+      "bias": 2.104948061968801,
+      "rmse": 3.672259368446828,
+      "correlation": 0.9992723255994631
+    },
+    "v": {
+      "n": 52769,
+      "bias": 33.28067632332607,
+      "rmse": 33.40287521430901,
+      "correlation": 0.9989536254396577
+    },
+    "zeta": {
+      "n": 52769,
+      "bias": -1.402516462735554e-07,
+      "rmse": 3.1417440240722307e-06,
+      "correlation": 0.9957928489582745
+    }
+  },
+  "original_four_on_original_grid": {
+    "u": {
+      "n": 52769,
+      "bias": -2.6900926023916427,
+      "rmse": 27.715627281007322,
+      "correlation": 0.9368771006342084
+    },
+    "v": {
+      "n": 52769,
+      "bias": 21.74475300844348,
+      "rmse": 48.06098850472431,
+      "correlation": 0.7011938972758983
+    },
+    "zeta": {
+      "n": 52769,
+      "bias": -3.919471421837312e-06,
+      "rmse": 3.3980154121797305e-05,
+      "correlation": 0.48588157691086775
+    }
+  },
+  "original_four_on_common_grid": {
+    "u": {
+      "n": 52769,
+      "bias": -2.6900926024410157,
+      "rmse": 27.715627281017888,
+      "correlation": 0.9368771006341842
+    },
+    "v": {
+      "n": 52769,
+      "bias": 21.74475300844896,
+      "rmse": 48.06098850472057,
+      "correlation": 0.7011938972760204
+    },
+    "zeta": {
+      "n": 52769,
+      "bias": -3.919471421844298e-06,
+      "rmse": 3.398015412180241e-05,
+      "correlation": 0.48588157691077294
+    }
+  },
+  "own4_newseed": {
+    "vs_reference": {
+      "u": {
+        "n": 52769,
+        "bias": -3.291344489170922,
+        "rmse": 10.701452904918387,
+        "correlation": 0.9918116567066008
+      },
+      "v": {
+        "n": 52769,
+        "bias": 0.12417216872684951,
+        "rmse": 9.21450157664945,
+        "correlation": 0.9883601259025744
+      },
+      "zeta": {
+        "n": 52769,
+        "bias": 4.356024911162501e-08,
+        "rmse": 1.441612298032741e-05,
+        "correlation": 0.9142754309848065
+      }
+    },
+    "vs_own8": {
+      "u": {
+        "n": 52769,
+        "bias": -3.213765700095809,
+        "rmse": 10.345102483569594,
+        "correlation": 0.9923637641203193
+      },
+      "v": {
+        "n": 52769,
+        "bias": -1.6795959385919665,
+        "rmse": 8.30777569437758,
+        "correlation": 0.9908132851905702
+      },
+      "zeta": {
+        "n": 52769,
+        "bias": 9.44389978495889e-08,
+        "rmse": 1.339742865897083e-05,
+        "correlation": 0.9253901946028383
+      }
+    },
+    "southern_u_peak_m_s": 148.52767118065964
+  },
+  "own4_samegrid_failure": {
+    "stage": "short/pass2 image advection",
+    "reason": "ParticleIntegrator required a time step below its minimum; the released code aborted. No final field exists and no invented field is substituted.",
+    "log": "beginning pass\nparameters read\ncreated work directory\ngrid read\nimage times read\nmaximum time separating valid image pairs: 1604\nadvecting images\n /scratch4/workspace/nicholas_pizzo_uri_edu-hubble-fig15-20261209/hubble_harkett_fig15_20261209/audit2020_20261209/runs/own4_samegrid/short/pass2/x1/earlierAdvectedImage_0.h5\nTime step 0.0261552 is smaller than the minimum 0.177442 in ParticleIntegrator::integrate()\nPass failed!\n"
+  },
+  "first_pass_grid_extremes": {
+    "own4_samegrid": {
+      "speed_p50_p95_p99_max_entire_grid": [
+        52.765945660162856,
+        153.66009960161617,
+        196.98156308878183,
+        308.758463309383
+      ],
+      "speed_p50_p95_p99_max_grs": [
+        99.17041791087524,
+        163.33897100365027,
+        184.03839309566592,
+        215.48354267831738
+      ],
+      "maximum_at_lon_lat": [
+        88.9,
+        -25.95
+      ]
+    },
+    "original_four": {
+      "speed_p50_p95_p99_max_entire_grid": [
+        53.56648230608538,
+        153.3638884104278,
+        199.560106872232,
+        314.40852415406556
+      ],
+      "speed_p50_p95_p99_max_grs": [
+        98.83409061113707,
+        163.06782314641805,
+        184.41219474705005,
+        205.3896665473022
+      ],
+      "maximum_at_lon_lat": [
+        102.9,
+        -26.049999999999997
+      ]
+    },
+    "own8": {
+      "speed_p50_p95_p99_max_entire_grid": [
+        38.13916174588715,
+        117.91360789191093,
+        126.50118412523183,
+        143.58249292033923
+      ],
+      "speed_p50_p95_p99_max_grs": [
+        84.63514116360169,
+        127.90781276751795,
+        135.98819482482384,
+        143.58249292033923
+      ],
+      "maximum_at_lon_lat": [
+        75.0,
+        -24.299999999999997
+      ]
+    }
+  },
+  "independent_geometry_checks": {
+    "geometry_factor_max_error_m_per_degree": 6.984919309616089e-10,
+    "solid_rotation_curl_max_error_s_inverse": 5.889335828908326e-11,
+    "longitude_sign_curl_max_error_s_inverse": 1.4475332864987838e-14
+  },
+  "scale_sensitivity": {
+    "note": "Diagnostic Gaussian smoothing of winds before differentiation, with pixel dimensions evaluated at GRS centre. Sigma is a chosen smoothing parameter, not inferred physical resolution. Agreement with a common-image reference does not establish true high-wavenumber accuracy. Adjacent cells are not independent samples.",
+    "results": [
+      {
+        "gaussian_sigma_km": 0,
+        "comparison": {
+          "u": {
+            "n": 52769,
+            "bias": -0.07757878907511356,
+            "rmse": 2.4714299807359557,
+            "correlation": 0.9995144032110369
+          },
+          "v": {
+            "n": 52769,
+            "bias": 1.8037681073188156,
+            "rmse": 3.7816071104769016,
+            "correlation": 0.9984562733393935
+          },
+          "zeta": {
+            "n": 52769,
+            "bias": -5.087874873796392e-08,
+            "rmse": 7.05344980846005e-06,
+            "correlation": 0.9793503996248707
+          }
+        }
+      },
+      {
+        "gaussian_sigma_km": 100,
+        "comparison": {
+          "u": {
+            "n": 52769,
+            "bias": -0.07850767692266931,
+            "rmse": 2.4067281940931817,
+            "correlation": 0.9995386680132834
+          },
+          "v": {
+            "n": 52769,
+            "bias": 1.804162761888652,
+            "rmse": 3.7226248788938823,
+            "correlation": 0.9985152251656979
+          },
+          "zeta": {
+            "n": 52769,
+            "bias": -4.630395516002575e-08,
+            "rmse": 6.626441461838686e-06,
+            "correlation": 0.9814914451875628
+          }
+        }
+      },
+      {
+        "gaussian_sigma_km": 250,
+        "comparison": {
+          "u": {
+            "n": 52769,
+            "bias": -0.08441012898610102,
+            "rmse": 2.1467547260661313,
+            "correlation": 0.9996295316153283
+          },
+          "v": {
+            "n": 52769,
+            "bias": 1.807398767869834,
+            "rmse": 3.478047304793514,
+            "correlation": 0.9987502544556955
+          },
+          "zeta": {
+            "n": 52769,
+            "bias": -2.9923288957653116e-08,
+            "rmse": 5.320401093043844e-06,
+            "correlation": 0.9872983741797842
+          }
+        }
+      },
+      {
+        "gaussian_sigma_km": 500,
+        "comparison": {
+          "u": {
+            "n": 52769,
+            "bias": -0.10232428729709864,
+            "rmse": 1.6211122236842934,
+            "correlation": 0.9997823314516593
+          },
+          "v": {
+            "n": 52769,
+            "bias": 1.8207681890142082,
+            "rmse": 2.958480125048646,
+            "correlation": 0.9992040632680972
+          },
+          "zeta": {
+            "n": 52769,
+            "bias": -6.163668535224481e-09,
+            "rmse": 3.3777303231784223e-06,
+            "correlation": 0.9939991738476308
+          }
+        }
+      },
+      {
+        "gaussian_sigma_km": 1000,
+        "comparison": {
+          "u": {
+            "n": 52769,
+            "bias": -0.1278543503230363,
+            "rmse": 0.8735104783581678,
+            "correlation": 0.9999310523532996
+          },
+          "v": {
+            "n": 52769,
+            "bias": 1.8391790710039573,
+            "rmse": 2.2780900188204787,
+            "correlation": 0.999710543805142
+          },
+          "zeta": {
+            "n": 52769,
+            "bias": -7.908944060897039e-09,
+            "rmse": 1.312037715825156e-06,
+            "correlation": 0.998612401447649
+          }
+        }
+      }
+    ]
+  },
+  "approximate_figure15_comparison": {
+    "note": "Approximate comparison to the color raster of Harkett Figure 15a, not a supplied numerical vorticity field. Tick-calibrated axes and the image color bar are used. All computed physical curls are negated explicitly to match the paper display polarity. Quantization and rendering introduce error.",
+    "x_pixel_to_shifted_longitude": [
+      -0.04686023265863977,
+      320.42637541590085
+    ],
+    "y_pixel_to_latitude": [
+      -0.04690418940358386,
+      -6.521306143179094
+    ],
+    "color_match_distance_p50_p95": [
+      1.0,
+      3.7416573867739413
+    ],
+    "comparisons": {
+      "released_benchmark": {
+        "n_pixels": 58643,
+        "rmse_s_inverse": 1.2407527202713356e-05,
+        "correlation": 0.9383062872681497,
+        "diagnostic_fitted_gain": 0.8850512745177268,
+        "diagnostic_fitted_offset_s_inverse": -1.0439761445645132e-07
+      },
+      "old_four": {
+        "n_pixels": 58643,
+        "rmse_s_inverse": 3.2020357846441364e-05,
+        "correlation": 0.5081180654433287,
+        "diagnostic_fitted_gain": 0.5333221004303483,
+        "diagnostic_fitted_offset_s_inverse": -1.0916169431845075e-05
+      },
+      "independent_eight": {
+        "n_pixels": 58643,
+        "rmse_s_inverse": 1.3276482039557518e-05,
+        "correlation": 0.9274606339816395,
+        "diagnostic_fitted_gain": 0.8820288623782238,
+        "diagnostic_fitted_offset_s_inverse": -2.3045617493225434e-07
+      },
+      "four_long_new_independent_seed": {
+        "n_pixels": 58643,
+        "rmse_s_inverse": 1.8845594669648596e-05,
+        "correlation": 0.8506350343769506,
+        "diagnostic_fitted_gain": 0.8053963907917846,
+        "diagnostic_fitted_offset_s_inverse": -2.0024800526850993e-06
+      }
+    }
+  },
+  "interpretation": [
+    "The main successful result uses eight independently navigated images and independently derived short-time initialization. No author velocity product was used to initialize that run.",
+    "Eight-frame and four-frame recipes differ in initial pairs, final pairs, and grid placement. The original comparison therefore did not isolate navigation.",
+    "Matching the eight-frame recipe substantially reduces the discrepancy. Same-exposure map registration predicts the measured northward offsets, but does not establish which navigation is absolutely correct.",
+    "The four-frame original-seed control fails after grid placement is standardized, demonstrating numerical sensitivity; it does not establish an isolated quantitative grid contribution.",
+    "All vorticity comparisons differentiate both wind fields with the same oblate-planet formula. They are not direct comparisons with a separately supplied author vorticity array.",
+    "The 2020 benchmark is the released Wong 2021 product. This does not prove identity with the unreleased numerical fields behind Harkett Figure 15.",
+    "No conclusion that 2020 navigation is inherently better than 2021/2023 is supported by this audit."
+  ]
+}

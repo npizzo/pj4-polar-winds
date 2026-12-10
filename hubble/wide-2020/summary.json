@@ -1,0 +1,2789 @@
+{
+  "date": "2020-09-20",
+  "observing_window_utc": "02:59:28\u201314:47:05",
+  "method": "Independent limb navigation of all eight full HST/WFC3 F631N frames; tiled ACCIV at 0.1 degree spacing; early and late short-time initializations; all sixteen cross-rotation image pairs. Gaussian sigma 0.2 degree smoothing before oblate-planet curl; per-tile curls blended, not derivatives across mosaic seams.",
+  "sampling_degrees": 0.1,
+  "smoothing_sigma_degrees": 0.2,
+  "navigation": "Same independent fitted disc centres/radii as the audited 2020 reconstruction. No author wind values are used as seeds.",
+  "screen": "mu > 0.35, mu0 > 0.25, valid WHT; nearby accepted matches from >=2 distinct pairs, NCC >=0.7 and residual advection correction <=25 m/s within 0.5 degree; >=5 nearby ties; speed <250 m/s; support eroded 0.3 degree. These are quality screens, not statistical confidence.",
+  "repeatability": "Both initializations present, speed difference <=10 m/s, vorticity difference <=1e-5 s^-1, final iteration speed change <=10 m/s and curl change <=1e-5 s^-1, overlap curl spread <1e-5 s^-1.",
+  "visible_extent": {
+    "longitude_unwrapped_min": -70.0,
+    "longitude_unwrapped_max": 210.0,
+    "latitude_min": -90.0,
+    "latitude_max": 88.70000000000002,
+    "cells": 4559092
+  },
+  "geometrically_usable_overlap_extent": {
+    "longitude_unwrapped_min": -25.200000000000017,
+    "longitude_unwrapped_max": 165.0,
+    "latitude_min": -70.7,
+    "latitude_max": 68.10000000000002,
+    "cells": 2376163
+  },
+  "supported_extent": {
+    "longitude_unwrapped_min": -23.900000000000006,
+    "longitude_unwrapped_max": 163.8,
+    "latitude_min": -69.5,
+    "latitude_max": 67.0,
+    "cells": 2022317
+  },
+  "repeatable_extent": {
+    "longitude_unwrapped_min": 1.0,
+    "longitude_unwrapped_max": 139.0,
+    "latitude_min": -69.5,
+    "latitude_max": 66.80000000000001,
+    "cells": 749221
+  },
+  "supported_area_fraction_of_usable_overlap": 0.8611800952532453,
+  "repeatable_area_fraction_of_supported": 0.363425603788028,
+  "GRS_vs_released_smoothed_benchmark": {
+    "u": {
+      "n": 12193,
+      "rmse": 7.309862697916306,
+      "correlation": 0.9961674436943994
+    },
+    "v": {
+      "n": 12193,
+      "rmse": 7.9875145892441735,
+      "correlation": 0.9909394145912003
+    },
+    "zeta": {
+      "n": 12193,
+      "rmse": 1.137804061989786e-05,
+      "correlation": 0.9432131445972232
+    }
+  },
+  "earlier_audited_GRS_vs_released_at_same_smoothing_and_sampling": {
+    "u": {
+      "n": 12193,
+      "rmse": 2.1771935306454426,
+      "correlation": 0.9996300827191359
+    },
+    "v": {
+      "n": 12193,
+      "rmse": 3.1056790485873718,
+      "correlation": 0.999016610369025
+    },
+    "zeta": {
+      "n": 12193,
+      "rmse": 4.83488942397696e-06,
+      "correlation": 0.9892157744786662
+    }
+  },
+  "cases": [
+    {
+      "tile": "t00",
+      "core": [
+        -50,
+        10,
+        -75,
+        -35
+      ],
+      "bounds": [
+        20.0,
+        -60.0,
+        -75.0,
+        -25.0
+      ],
+      "long_overlap_core_cells": 68191,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t00_late",
+      "status": "complete",
+      "supported_cells": 78640,
+      "stable_cells": 77632
+    },
+    {
+      "tile": "t01",
+      "core": [
+        10,
+        70,
+        -75,
+        -35
+      ],
+      "bounds": [
+        80.0,
+        0.0,
+        -75.0,
+        -25.0
+      ],
+      "long_overlap_core_cells": 208606,
+      "seed": "early",
+      "short_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t01_early",
+      "status": "complete",
+      "supported_cells": 197819,
+      "stable_cells": 196186
+    },
+    {
+      "tile": "t01",
+      "core": [
+        10,
+        70,
+        -75,
+        -35
+      ],
+      "bounds": [
+        80.0,
+        0.0,
+        -75.0,
+        -25.0
+      ],
+      "long_overlap_core_cells": 208606,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t01_late",
+      "status": "complete",
+      "supported_cells": 269278,
+      "stable_cells": 266829
+    },
+    {
+      "tile": "t02",
+      "core": [
+        70,
+        130,
+        -75,
+        -35
+      ],
+      "bounds": [
+        140.0,
+        60.0,
+        -75.0,
+        -25.0
+      ],
+      "long_overlap_core_cells": 206795,
+      "seed": "early",
+      "short_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t02_early",
+      "status": "complete",
+      "supported_cells": 253054,
+      "stable_cells": 249662
+    },
+    {
+      "tile": "t02",
+      "core": [
+        70,
+        130,
+        -75,
+        -35
+      ],
+      "bounds": [
+        140.0,
+        60.0,
+        -75.0,
+        -25.0
+      ],
+      "long_overlap_core_cells": 206795,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t02_late",
+      "status": "complete",
+      "supported_cells": 271902,
+      "stable_cells": 269362
+    },
+    {
+      "tile": "t03",
+      "core": [
+        130,
+        190,
+        -75,
+        -35
+      ],
+      "bounds": [
+        200.0,
+        120.0,
+        -75.0,
+        -25.0
+      ],
+      "long_overlap_core_cells": 78730,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t03_late",
+      "status": "complete",
+      "supported_cells": 97070,
+      "stable_cells": 96584
+    },
+    {
+      "tile": "t10",
+      "core": [
+        -50,
+        10,
+        -35,
+        5
+      ],
+      "bounds": [
+        20.0,
+        -60.0,
+        -45.0,
+        15.0
+      ],
+      "long_overlap_core_cells": 137572,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t10_late",
+      "status": "complete",
+      "supported_cells": 169600,
+      "stable_cells": 160936
+    },
+    {
+      "tile": "t11",
+      "core": [
+        10,
+        70,
+        -35,
+        5
+      ],
+      "bounds": [
+        80.0,
+        0.0,
+        -45.0,
+        15.0
+      ],
+      "long_overlap_core_cells": 241001,
+      "seed": "early",
+      "short_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t11_early",
+      "status": "complete",
+      "supported_cells": 393608,
+      "stable_cells": 390252
+    },
+    {
+      "tile": "t11",
+      "core": [
+        10,
+        70,
+        -35,
+        5
+      ],
+      "bounds": [
+        80.0,
+        0.0,
+        -45.0,
+        15.0
+      ],
+      "long_overlap_core_cells": 241001,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t11_late",
+      "status": "complete",
+      "supported_cells": 417871,
+      "stable_cells": 414743
+    },
+    {
+      "tile": "t12",
+      "core": [
+        70,
+        130,
+        -35,
+        5
+      ],
+      "bounds": [
+        140.0,
+        60.0,
+        -45.0,
+        15.0
+      ],
+      "long_overlap_core_cells": 241001,
+      "seed": "early",
+      "short_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t12_early",
+      "status": "complete",
+      "supported_cells": 384107,
+      "stable_cells": 380379
+    },
+    {
+      "tile": "t12",
+      "core": [
+        70,
+        130,
+        -35,
+        5
+      ],
+      "bounds": [
+        140.0,
+        60.0,
+        -45.0,
+        15.0
+      ],
+      "long_overlap_core_cells": 241001,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t12_late",
+      "status": "complete",
+      "supported_cells": 408786,
+      "stable_cells": 404692
+    },
+    {
+      "tile": "t13",
+      "core": [
+        130,
+        190,
+        -35,
+        5
+      ],
+      "bounds": [
+        200.0,
+        120.0,
+        -45.0,
+        15.0
+      ],
+      "long_overlap_core_cells": 138168,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t13_late",
+      "status": "complete",
+      "supported_cells": 157907,
+      "stable_cells": 147326
+    },
+    {
+      "tile": "t20",
+      "core": [
+        -50,
+        10,
+        5,
+        45
+      ],
+      "bounds": [
+        20.0,
+        -60.0,
+        -5.0,
+        55.0
+      ],
+      "long_overlap_core_cells": 126391,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t20_late",
+      "status": "complete",
+      "supported_cells": 155575,
+      "stable_cells": 144521
+    },
+    {
+      "tile": "t21",
+      "core": [
+        10,
+        70,
+        5,
+        45
+      ],
+      "bounds": [
+        80.0,
+        0.0,
+        -5.0,
+        55.0
+      ],
+      "long_overlap_core_cells": 241001,
+      "seed": "early",
+      "short_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t21_early",
+      "status": "complete",
+      "supported_cells": 405807,
+      "stable_cells": 402468
+    },
+    {
+      "tile": "t21",
+      "core": [
+        10,
+        70,
+        5,
+        45
+      ],
+      "bounds": [
+        80.0,
+        0.0,
+        -5.0,
+        55.0
+      ],
+      "long_overlap_core_cells": 241001,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t21_late",
+      "status": "complete",
+      "supported_cells": 413309,
+      "stable_cells": 410699
+    },
+    {
+      "tile": "t22",
+      "core": [
+        70,
+        130,
+        5,
+        45
+      ],
+      "bounds": [
+        140.0,
+        60.0,
+        -5.0,
+        55.0
+      ],
+      "long_overlap_core_cells": 241001,
+      "seed": "early",
+      "short_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t22_early",
+      "status": "complete",
+      "supported_cells": 375565,
+      "stable_cells": 373021
+    },
+    {
+      "tile": "t22",
+      "core": [
+        70,
+        130,
+        5,
+        45
+      ],
+      "bounds": [
+        140.0,
+        60.0,
+        -5.0,
+        55.0
+      ],
+      "long_overlap_core_cells": 241001,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t22_late",
+      "status": "complete",
+      "supported_cells": 407268,
+      "stable_cells": 404720
+    },
+    {
+      "tile": "t23",
+      "core": [
+        130,
+        190,
+        5,
+        45
+      ],
+      "bounds": [
+        200.0,
+        120.0,
+        -5.0,
+        55.0
+      ],
+      "long_overlap_core_cells": 130174,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t23_late",
+      "status": "complete",
+      "supported_cells": 145281,
+      "stable_cells": 138078
+    },
+    {
+      "tile": "t30",
+      "core": [
+        -50,
+        10,
+        45,
+        75
+      ],
+      "bounds": [
+        20.0,
+        -60.0,
+        35.0,
+        75.0
+      ],
+      "long_overlap_core_cells": 28299,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t30_late",
+      "status": "complete",
+      "supported_cells": 61491,
+      "stable_cells": 60944
+    },
+    {
+      "tile": "t31",
+      "core": [
+        10,
+        70,
+        45,
+        75
+      ],
+      "bounds": [
+        80.0,
+        0.0,
+        35.0,
+        75.0
+      ],
+      "long_overlap_core_cells": 132146,
+      "seed": "early",
+      "short_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t31_early",
+      "status": "complete",
+      "supported_cells": 202259,
+      "stable_cells": 200508
+    },
+    {
+      "tile": "t31",
+      "core": [
+        10,
+        70,
+        45,
+        75
+      ],
+      "bounds": [
+        80.0,
+        0.0,
+        35.0,
+        75.0
+      ],
+      "long_overlap_core_cells": 132146,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t31_late",
+      "status": "complete",
+      "supported_cells": 195569,
+      "stable_cells": 193592
+    },
+    {
+      "tile": "t32",
+      "core": [
+        70,
+        130,
+        45,
+        75
+      ],
+      "bounds": [
+        140.0,
+        60.0,
+        35.0,
+        75.0
+      ],
+      "long_overlap_core_cells": 130102,
+      "seed": "early",
+      "short_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t32_early",
+      "status": "complete",
+      "supported_cells": 188557,
+      "stable_cells": 186566
+    },
+    {
+      "tile": "t32",
+      "core": [
+        70,
+        130,
+        45,
+        75
+      ],
+      "bounds": [
+        140.0,
+        60.0,
+        35.0,
+        75.0
+      ],
+      "long_overlap_core_cells": 130102,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t32_late",
+      "status": "complete",
+      "supported_cells": 187571,
+      "stable_cells": 185369
+    },
+    {
+      "tile": "t33",
+      "core": [
+        130,
+        190,
+        45,
+        75
+      ],
+      "bounds": [
+        200.0,
+        120.0,
+        35.0,
+        75.0
+      ],
+      "long_overlap_core_cells": 36415,
+      "seed": "late",
+      "short_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "long_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "case": "t33_late",
+      "status": "complete",
+      "supported_cells": 67622,
+      "stable_cells": 67414
+    }
+  ],
+  "limitations": [
+    "A representative steady wind is fit across an approximately 12-hour observing sequence; evolving clouds and winds can bias the reconstruction.",
+    "Not a full 360-degree global map: one observing sequence samples only part of Jupiter.",
+    "High-latitude and limb areas are excluded when foreshortening or track support is inadequate.",
+    "Repeatability is not absolute atmospheric accuracy; common navigation biases can survive both initializations.",
+    "The 0.1-degree grid and 0.2-degree smoothing are not measured physical resolution. Correlation windows span roughly 2\u20134 degrees; metric distances vary with latitude.",
+    "Vorticity is physical outward-positive curl, without SQG, a geostrophic closure, or an incompressibility constraint.",
+    "The 2021 and 2023 sequences are not recomputed in this 2020 extension."
+  ],
+  "field_diagnostics": {
+    "vorticity_percentiles_1_50_99_s_inverse": [
+      -4.872440142207779e-05,
+      8.944527962739812e-08,
+      4.696332805906431e-05
+    ],
+    "speed_percentiles_1_50_99_m_s": [
+      1.5591560697555542,
+      24.335350036621094,
+      147.41396301269538
+    ],
+    "supported_cell_fraction_outside_plot_color_scale": 0.00019383706906483998
+  },
+  "initialization_difference_percentiles_50_95": {
+    "velocity_m_s": [
+      5.199004343178821,
+      43.23130541472464
+    ],
+    "vorticity_s_inverse": [
+      6.703519344195042e-06,
+      3.3882938206848066e-05
+    ]
+  },
+  "tile_overlap_checks": {
+    "early": {
+      "cells_with_multiple_tiles": 724265,
+      "weighted_vorticity_spread_percentiles_50_95_s_inverse": [
+        9.807777003822738e-07,
+        8.485901087647556e-06
+      ]
+    },
+    "late": {
+      "cells_with_multiple_tiles": 1087738,
+      "weighted_vorticity_spread_percentiles_50_95_s_inverse": [
+        1.3031642190488823e-06,
+        8.602731317655646e-06
+      ]
+    }
+  },
+  "threshold_sensitivity": [
+    {
+      "initialization_velocity_threshold_m_s": 5,
+      "initialization_vorticity_threshold_s_inverse": 5e-06,
+      "fraction_of_supported_area": 0.1850935213179565
+    },
+    {
+      "initialization_velocity_threshold_m_s": 10,
+      "initialization_vorticity_threshold_s_inverse": 1e-05,
+      "fraction_of_supported_area": 0.363425603788028
+    },
+    {
+      "initialization_velocity_threshold_m_s": 20,
+      "initialization_vorticity_threshold_s_inverse": 2e-05,
+      "fraction_of_supported_area": 0.5296002580064125
+    }
+  ]
+}
