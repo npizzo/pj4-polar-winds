@@ -1,0 +1,36 @@
+{
+  "A": {
+    "original_ties": 76344,
+    "retained_ties": 41270,
+    "failure_particles": 13296,
+    "failure_outside_domain": 357,
+    "max_failure_angular_speed_deg_s": 0.004733344275481982,
+    "failure_lon_min": 57.04467902271204,
+    "failure_lon_max": 90.2317072655303,
+    "input_seed_speed_percentiles": [
+      60.87499057099266,
+      213.93626814178924,
+      326.2721427646611,
+      420.03982095028846
+    ],
+    "bounded_exit_code": 0,
+    "bounded_log_tail": "ter fit 3.76451e-05\nlevel 2: 30/49 nonzero control points found.\n         rms residual after fit 3.75511e-05\nlevel 3: 56/121 nonzero control points found.\n         rms residual after fit 3.69464e-05\nlevel 4: 108/361 nonzero control points found.\n         rms residual after fit 3.47222e-05\nlevel 5: 266/1225 nonzero control points found.\n         rms residual after fit 2.9883e-05\nlevel 6: 813/4489 nonzero control points found.\n         rms residual after fit 2.23862e-05\nlevel 7: 2657/17161 nonzero control points found.\n         rms residual after fit 1.49788e-05\nlevel 8: 7077/67081 nonzero control points found.\n         rms residual after fit 1.25925e-05\nlevel 9: 5557/265225 nonzero control points found.\n         rms residual after fit 1.23743e-05\nmultilevelBSplineApproximation finished at level 9\n  smooth fit RMS one-sigma uncertainty: 1.23743e-05\n  smooth fit mean residual: 1.23743e-05\n  residual change: 0.0343\n  smooth fit RMS one-sigma uncertainty: 1.23743e-05\nvelocities constructed\n"
+  },
+  "B": {
+    "original_ties": 90212,
+    "retained_ties": 48238,
+    "failure_particles": 20731,
+    "failure_outside_domain": 740,
+    "max_failure_angular_speed_deg_s": 0.022135543962202447,
+    "failure_lon_min": 44.63131779624332,
+    "failure_lon_max": 95.84486600035491,
+    "input_seed_speed_percentiles": [
+      56.07807717602296,
+      150.23103557621565,
+      214.6041002518358,
+      351.6858444294347
+    ],
+    "bounded_exit_code": 0,
+    "bounded_log_tail": "fter fit 3.7685e-05\nlevel 2: 30/49 nonzero control points found.\n         rms residual after fit 3.75798e-05\nlevel 3: 56/121 nonzero control points found.\n         rms residual after fit 3.7243e-05\nlevel 4: 108/361 nonzero control points found.\n         rms residual after fit 3.43365e-05\nlevel 5: 264/1225 nonzero control points found.\n         rms residual after fit 2.83445e-05\nlevel 6: 817/4489 nonzero control points found.\n         rms residual after fit 1.98368e-05\nlevel 7: 2693/17161 nonzero control points found.\n         rms residual after fit 1.29945e-05\nlevel 8: 7869/67081 nonzero control points found.\n         rms residual after fit 1.08846e-05\nlevel 9: 7400/265225 nonzero control points found.\n         rms residual after fit 1.06921e-05\nmultilevelBSplineApproximation finished at level 9\n  smooth fit RMS one-sigma uncertainty: 1.06921e-05\n  smooth fit mean residual: 1.06921e-05\n  residual change: 0.0076\n  smooth fit RMS one-sigma uncertainty: 1.06921e-05\nvelocities constructed\n"
+  }
+}

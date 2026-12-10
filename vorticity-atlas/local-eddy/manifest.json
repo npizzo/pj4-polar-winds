@@ -1,0 +1,58 @@
+{
+  "known-vortex-controls.png": {
+    "bytes": 752620,
+    "sha256": "cb6d0c7e8eb674024ddfe2a13e59d3f873eaec6d59fe5ee256a324c667215b1e"
+  },
+  "scale-tradeoff.jpg": {
+    "bytes": 345356,
+    "sha256": "d377d6c8f5c1e8971611d7a9cfdc6ec0c66ea711c48b828b70f961d295f07478"
+  },
+  "common-support-comparison.json": {
+    "bytes": 1078,
+    "sha256": "dbbfe464cac7c6fa18c6859114f525952157aef86d8ef4621d22fb8eed6c92f0"
+  },
+  "independent-vorticity.png": {
+    "bytes": 537647,
+    "sha256": "e0a3f8930b82c2b3bfafcc9490b28651ee24737c5d1fd2db4b3b89a74a0828b4"
+  },
+  "scale-tradeoff.png": {
+    "bytes": 603157,
+    "sha256": "bc36c36794c04f731ab97d71e9a21bb5cc4c8efa1b0946f05725581e09485fd5"
+  },
+  "failure-diagnosis.json": {
+    "bytes": 3012,
+    "sha256": "195d545d1b4842d5f51c3943f4ca89f0ee25b9378cda39c7c8a5fc229645db1b"
+  },
+  "known-vortex-controls.jpg": {
+    "bytes": 276416,
+    "sha256": "3ec36a25961bd7028f70f031a1112f35d6a99a085512e67dfcf00b2c4e8a4fa6"
+  },
+  "local-metrics.json": {
+    "bytes": 7912,
+    "sha256": "b16af3462629a6206921c4101a4240d120944847a7381f6404dafcdcaead8898"
+  },
+  "image-navigation-metrics.json": {
+    "bytes": 3839,
+    "sha256": "02ab0dbf2b44dd13ef563e565112800037eb433555c084043b31d73732e0f301"
+  },
+  "navigation-sensitivity.jpg": {
+    "bytes": 243019,
+    "sha256": "55a09aeb66e20a5632f96ebf326eb5107e556aeb76a052e6a64fb5727ee39e7e"
+  },
+  "index.html": {
+    "bytes": 14717,
+    "sha256": "2b10196a7eaf062e9d1f24a29809836e0158d3fca9abf62627d70a8f197ac6ea"
+  },
+  "cloud-and-vorticity.jpg": {
+    "bytes": 205706,
+    "sha256": "50d05dafbcf0225e745d03c48beb81964fd711e7694a4140ab3239fe31115f20"
+  },
+  "known-vortex-metrics.json": {
+    "bytes": 20170,
+    "sha256": "8d1a6e22cf9192dd50179fcdebc3db7c989ef4137c17704b24b3d0be0928161b"
+  },
+  "independent-vorticity.jpg": {
+    "bytes": 307929,
+    "sha256": "1c59552686e01fc559983c3f97856fda56b520880becf7f603c52214ca9d6bed"
+  }
+}
