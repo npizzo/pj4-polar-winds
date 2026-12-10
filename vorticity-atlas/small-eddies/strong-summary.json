@@ -1,0 +1,136 @@
+{
+  "synthetic": [
+    {
+      "radius_of_peak_speed_km": 0,
+      "window_deg": 2.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 0.10651544275007588,
+      "vorticity_gain_same_smoothing": null,
+      "vorticity_correlation": null,
+      "vorticity_rmse_s_inverse": 2.2290459412223104e-07,
+      "abs_vorticity_p99": 5.727614305768812e-07
+    },
+    {
+      "radius_of_peak_speed_km": 0,
+      "window_deg": 1.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 0.13558142738655163,
+      "vorticity_gain_same_smoothing": null,
+      "vorticity_correlation": null,
+      "vorticity_rmse_s_inverse": 3.4276791646519923e-07,
+      "abs_vorticity_p99": 9.317304496208399e-07
+    },
+    {
+      "radius_of_peak_speed_km": 0,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 0.18694638785930512,
+      "vorticity_gain_same_smoothing": null,
+      "vorticity_correlation": null,
+      "vorticity_rmse_s_inverse": 6.09235627089377e-07,
+      "abs_vorticity_p99": 1.581249454848568e-06
+    },
+    {
+      "radius_of_peak_speed_km": 350,
+      "window_deg": 2.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 9.464346109089568,
+      "vorticity_gain_same_smoothing": -0.050096970405056486,
+      "vorticity_correlation": -0.14633506210706773,
+      "vorticity_rmse_s_inverse": 3.15946979293836e-05,
+      "abs_vorticity_p99": 2.8464602272779602e-05
+    },
+    {
+      "radius_of_peak_speed_km": 350,
+      "window_deg": 1.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 8.574443061359654,
+      "vorticity_gain_same_smoothing": 0.11371115039198261,
+      "vorticity_correlation": 0.27894779999792657,
+      "vorticity_rmse_s_inverse": 2.7226260619747314e-05,
+      "abs_vorticity_p99": 3.045911501987196e-05
+    },
+    {
+      "radius_of_peak_speed_km": 350,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 8.006752853011195,
+      "vorticity_gain_same_smoothing": 0.11159508808337176,
+      "vorticity_correlation": 0.33488556096015176,
+      "vorticity_rmse_s_inverse": 2.646446094845386e-05,
+      "abs_vorticity_p99": 2.373921352775488e-05
+    },
+    {
+      "radius_of_peak_speed_km": 700,
+      "window_deg": 2.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.9415340482207499,
+      "vector_rmse_m_s": 20.4976813937202,
+      "vorticity_gain_same_smoothing": 0.4043523242884055,
+      "vorticity_correlation": 0.5532045294838502,
+      "vorticity_rmse_s_inverse": 4.752427369222859e-05,
+      "abs_vorticity_p99": 7.683821182127973e-05
+    },
+    {
+      "radius_of_peak_speed_km": 700,
+      "window_deg": 1.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.9118912642579059,
+      "vector_rmse_m_s": 12.394522312035628,
+      "vorticity_gain_same_smoothing": 0.5993113449496307,
+      "vorticity_correlation": 0.8190457962507367,
+      "vorticity_rmse_s_inverse": 2.879554325544662e-05,
+      "abs_vorticity_p99": 8.025530264956974e-05
+    },
+    {
+      "radius_of_peak_speed_km": 700,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.9231609862714295,
+      "vector_rmse_m_s": 12.086641901668171,
+      "vorticity_gain_same_smoothing": 0.664077279539549,
+      "vorticity_correlation": 0.8616002238377786,
+      "vorticity_rmse_s_inverse": 2.5743413721395163e-05,
+      "abs_vorticity_p99": 8.663330278980978e-05
+    },
+    {
+      "radius_of_peak_speed_km": 1400,
+      "window_deg": 2.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.5902602281264941,
+      "vector_rmse_m_s": 17.847813003234737,
+      "vorticity_gain_same_smoothing": 0.9560548219049628,
+      "vorticity_correlation": 0.9123892232332762,
+      "vorticity_rmse_s_inverse": 2.975482004844852e-05,
+      "abs_vorticity_p99": 0.0001808956858624622
+    },
+    {
+      "radius_of_peak_speed_km": 1400,
+      "window_deg": 1.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.6360904309814903,
+      "vector_rmse_m_s": 14.595813480640144,
+      "vorticity_gain_same_smoothing": 0.9433045595347322,
+      "vorticity_correlation": 0.9428916882064518,
+      "vorticity_rmse_s_inverse": 2.5439242473750566e-05,
+      "abs_vorticity_p99": 0.00018800467757395102
+    },
+    {
+      "radius_of_peak_speed_km": 1400,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.7487193497711905,
+      "vector_rmse_m_s": 16.96706153858844,
+      "vorticity_gain_same_smoothing": 0.924681438097075,
+      "vorticity_correlation": 0.934973892844805,
+      "vorticity_rmse_s_inverse": 2.6872220830733917e-05,
+      "abs_vorticity_p99": 0.00019116159196988817
+    }
+  ]
+}
