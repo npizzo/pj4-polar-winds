@@ -1,0 +1,188 @@
+{
+  "created": "2026-12-10",
+  "grid_degrees": 0.1,
+  "existing_smoothing_sigma_degrees": 0.2,
+  "tracking_window_degrees": 2,
+  "panels": [
+    {
+      "id": "hubble-2020-supported",
+      "title": "Hubble \u00b7 20 September 2020 \u00b7 F631N",
+      "selection": "Supported",
+      "fraction_percent": 87.3624,
+      "input_grid": [
+        1801,
+        2801
+      ],
+      "image_size": [
+        6000,
+        3600
+      ],
+      "map_raster_pixels": [
+        4890,
+        2700
+      ],
+      "files": {
+        "standard": {
+          "file": "hubble-2020-supported-standard.png",
+          "bytes": 3238464,
+          "sha256": "37daeff7962e474986dc47d6403c5de6b8296145beacb88c543982bb051e7c06"
+        },
+        "enhanced": {
+          "file": "hubble-2020-supported-enhanced.png",
+          "bytes": 4609400,
+          "sha256": "ebc7d6bdf3e234c9d0a23486e77f1b4fc7dabcef35dca5a650c18bc9e4a5185a"
+        }
+      }
+    },
+    {
+      "id": "hubble-2020-repeatable",
+      "title": "Hubble \u00b7 20 September 2020 \u00b7 F631N",
+      "selection": "Repeatability-screened",
+      "fraction_percent": 31.7435,
+      "input_grid": [
+        1801,
+        2801
+      ],
+      "image_size": [
+        6000,
+        3600
+      ],
+      "map_raster_pixels": [
+        4890,
+        2700
+      ],
+      "files": {
+        "standard": {
+          "file": "hubble-2020-repeatable-standard.png",
+          "bytes": 1757428,
+          "sha256": "182d621d6f105c91f8ab5cc26b8e4d25abdcab6b11a7af8499c6417c29a0fd6c"
+        },
+        "enhanced": {
+          "file": "hubble-2020-repeatable-enhanced.png",
+          "bytes": 2393399,
+          "sha256": "ef1fbcdeb923de9cbd6427747a6e30d59fa62f148919a003074b7fe1e0462356"
+        }
+      }
+    },
+    {
+      "id": "jwst-july-2022-supported",
+      "title": "JWST \u00b7 27 July 2022 \u00b7 F212N",
+      "selection": "Supported",
+      "fraction_percent": 89.4316,
+      "input_grid": [
+        1501,
+        1801
+      ],
+      "image_size": [
+        6000,
+        3600
+      ],
+      "map_raster_pixels": [
+        4890,
+        2700
+      ],
+      "files": {
+        "standard": {
+          "file": "jwst-july-2022-supported-standard.png",
+          "bytes": 2799110,
+          "sha256": "698e5a86f95a5044f603e951dfa66ed751a7a4b5e6b65b58d8f9bc4adab9bf75"
+        },
+        "enhanced": {
+          "file": "jwst-july-2022-supported-enhanced.png",
+          "bytes": 3627686,
+          "sha256": "f338729488f92d09c0f80d6b2cc063634d7200e4bf513ae1dd9de6dfaa2ffdd7"
+        }
+      }
+    },
+    {
+      "id": "jwst-july-2022-repeatable",
+      "title": "JWST \u00b7 27 July 2022 \u00b7 F212N",
+      "selection": "Repeatability-screened",
+      "fraction_percent": 30.3104,
+      "input_grid": [
+        1501,
+        1801
+      ],
+      "image_size": [
+        6000,
+        3600
+      ],
+      "map_raster_pixels": [
+        4890,
+        2700
+      ],
+      "files": {
+        "standard": {
+          "file": "jwst-july-2022-repeatable-standard.png",
+          "bytes": 1373630,
+          "sha256": "b64e3aacedd1d36d1a4062353cd8d3d0195eec8f987b97f5b600eefb321fd30f"
+        },
+        "enhanced": {
+          "file": "jwst-july-2022-repeatable-enhanced.png",
+          "bytes": 1837082,
+          "sha256": "7173561fb245d7397ec39baead7651f16d1cb7ca3b6e1476108bbf1cd49adfe0"
+        }
+      }
+    },
+    {
+      "id": "jwst-november-2022-supported",
+      "title": "JWST \u00b7 16 November 2022 \u00b7 F212N",
+      "selection": "Supported",
+      "fraction_percent": 85.3781,
+      "input_grid": [
+        1501,
+        2301
+      ],
+      "image_size": [
+        6000,
+        3600
+      ],
+      "map_raster_pixels": [
+        4890,
+        2700
+      ],
+      "files": {
+        "standard": {
+          "file": "jwst-november-2022-supported-standard.png",
+          "bytes": 2031203,
+          "sha256": "5028f0863ac54077a37f3cfa1c5280581bf4a2092363d506a0d40c88e92a9ebd"
+        },
+        "enhanced": {
+          "file": "jwst-november-2022-supported-enhanced.png",
+          "bytes": 1583837,
+          "sha256": "452e2916990895a58fbcbe4268efb45440818ac5974d5779c4f95eadff646ce5"
+        }
+      }
+    },
+    {
+      "id": "jwst-november-2022-repeatable",
+      "title": "JWST \u00b7 16 November 2022 \u00b7 F212N",
+      "selection": "Repeatability-screened",
+      "fraction_percent": 3.2266,
+      "input_grid": [
+        1501,
+        2301
+      ],
+      "image_size": [
+        6000,
+        3600
+      ],
+      "map_raster_pixels": [
+        4890,
+        2700
+      ],
+      "files": {
+        "standard": {
+          "file": "jwst-november-2022-repeatable-standard.png",
+          "bytes": 461235,
+          "sha256": "87553a2029d2981aa1a49f620a8c985bf9e6a18642d56cd7485b8e993be9de86"
+        },
+        "enhanced": {
+          "file": "jwst-november-2022-repeatable-enhanced.png",
+          "bytes": 473682,
+          "sha256": "601fbfc1759893495a39811821623fdffc2d96b3c738368dda82257fd28aa848"
+        }
+      }
+    }
+  ]
+}
