@@ -1,0 +1,189 @@
+{
+  "files": [
+    {
+      "file": "experiment-results.json",
+      "bytes": 17318,
+      "sha256": "84e9bdd6c4f828346bebb87d645ea9e22c6db598b73942047ccdc6e19395d836"
+    },
+    {
+      "file": "fine-summary.json",
+      "bytes": 7406,
+      "sha256": "4933ebac54a2f3fe99f305c7cdea1e8b97f4e914a5ff1f23e967c391cfedc3a8"
+    },
+    {
+      "file": "fine-synthetic-recovery-preview.jpg",
+      "bytes": 172954,
+      "sha256": "417ab78bb0c4b6325fec4370c3926ab8e3237baf15e3ce3b84827d1d9b488d14"
+    },
+    {
+      "file": "fine-synthetic-recovery.png",
+      "bytes": 754047,
+      "sha256": "1e7d01fcf65a18ca468ff3f7c0a140a6215f49e3d19eb32fb2192e3c7b85156b"
+    },
+    {
+      "file": "index.html",
+      "bytes": 11476,
+      "sha256": "77de18303a061629ffdf781cd109da14792c293e0609a8e0694973c63fd3f0fb"
+    },
+    {
+      "file": "north-independent-preview.jpg",
+      "bytes": 177858,
+      "sha256": "4a13241fda87b26e3b27a6be9eece94d2259eef1888b755c85853a8c03c32be1"
+    },
+    {
+      "file": "north-independent.png",
+      "bytes": 1936493,
+      "sha256": "69b2a83b4188f1a49539f70e90b0bee333e2ecf9f0ea4f7577de9f0a94b392b2"
+    },
+    {
+      "file": "north-sampled-winds.csv.gz",
+      "bytes": 572889,
+      "sha256": "7832c24134afefff7c218fae52816854be990a85998c85968ac766bb001f6a09"
+    },
+    {
+      "file": "north-selected-preview.jpg",
+      "bytes": 153055,
+      "sha256": "96783ffa5e34d5f5d8343ea8954cb2482c3ef301a5238e67b321f3c37af252bd"
+    },
+    {
+      "file": "north-selected.png",
+      "bytes": 878578,
+      "sha256": "bef219cc2616b31e712772b421c3d9bd2111df6372b101c1fa79b70e49dc89fb"
+    },
+    {
+      "file": "north-window-comparison-preview.jpg",
+      "bytes": 312632,
+      "sha256": "b6fd8f8483ac47ed33d268adafbe39703f38178fcfd5f54f0de7eb8698312dde"
+    },
+    {
+      "file": "north-window-comparison.png",
+      "bytes": 3187472,
+      "sha256": "4f5878e8dd190a3180eda663d2a12d3272d92817b29640a2aec303121d45424f"
+    },
+    {
+      "file": "processing-record.zip",
+      "bytes": 276025,
+      "sha256": "39238b1156a21a23cee80163e0e76041b3d558f415559d108475c2ae3b9f5645"
+    },
+    {
+      "file": "repeatability.csv",
+      "bytes": 13995,
+      "sha256": "350af736754253aae1ed5c33381b2f23e2ebbd72e53d49ea3fee5764d68a7ada"
+    },
+    {
+      "file": "selected-cloud-regions.jpg",
+      "bytes": 360208,
+      "sha256": "5ac79f82ca6b729e3f2c9a576ab8df5d19d51d79b055316e8377b909ebebf175"
+    },
+    {
+      "file": "short-interval-comparison-preview.jpg",
+      "bytes": 452708,
+      "sha256": "acd5e235f05142285a4c6f20fd91cab80498b4b534513b0daa87f8f80658c15a"
+    },
+    {
+      "file": "short-interval-comparison.png",
+      "bytes": 2533493,
+      "sha256": "f566761a3757ab7e4ffeca2f8aae178a05d34ac4c23f777ae55c5029c64767a8"
+    },
+    {
+      "file": "south-independent-preview.jpg",
+      "bytes": 186967,
+      "sha256": "6d1d8ee845795ec9ba0093e04bfc41c6d0b139fb5feb4263805541eb76ca41f3"
+    },
+    {
+      "file": "south-independent.png",
+      "bytes": 1980642,
+      "sha256": "f2a91a6adff3aed658b1379e408dacf17257addd53e2f603ead2920e7ccc053b"
+    },
+    {
+      "file": "south-sampled-winds.csv.gz",
+      "bytes": 598430,
+      "sha256": "b398c2e6260ae16b25e6a2d16733c7f8fb4816da43372e57f3f7badf255e41c6"
+    },
+    {
+      "file": "south-selected-preview.jpg",
+      "bytes": 155448,
+      "sha256": "8c0ad7eec89318f71dec948bd466d5587b021b6fca6a5be2f3ad335c1f486e4a"
+    },
+    {
+      "file": "south-selected.png",
+      "bytes": 877587,
+      "sha256": "8c4d5d5bf793670070e19d8a46478bfd87b0a0314153bf2a74e4012a53a9cadc"
+    },
+    {
+      "file": "south-window-comparison-preview.jpg",
+      "bytes": 322681,
+      "sha256": "0c8c678f469c408c306a3e824520ee773e0e520afbd3b73c54b73eef2ead072f"
+    },
+    {
+      "file": "south-window-comparison.png",
+      "bytes": 3181062,
+      "sha256": "86618b600d13a90c02f86307ec7fcbb179ab0ddfb657c6f12f84ce1c46af1140"
+    },
+    {
+      "file": "strong-summary.json",
+      "bytes": 4800,
+      "sha256": "47979d420aa4d5f3d42c7fb515f0acf4cd671fa3447667aeb2a22a492894bb6a"
+    },
+    {
+      "file": "strong-synthetic-recovery-preview.jpg",
+      "bytes": 159440,
+      "sha256": "392a68859de875791d03f350e6f23468bdab7025435aa964ecad5299fad49402"
+    },
+    {
+      "file": "strong-synthetic-recovery.png",
+      "bytes": 604672,
+      "sha256": "a8f630e9c802bae6a08317d89c8af0d0659333b3e145843a439948b05a75e258"
+    },
+    {
+      "file": "summary.json",
+      "bytes": 92767,
+      "sha256": "d511c83cd76c390cff243287f2363c563232fbcef7cfadbff35cc6784072120d"
+    },
+    {
+      "file": "synthetic-recovery-preview.jpg",
+      "bytes": 161712,
+      "sha256": "b19f8e776a25fd4ef5d08c241f0a27ba1127d03bbc80fe7db75ba092499e606b"
+    },
+    {
+      "file": "synthetic-recovery.png",
+      "bytes": 636587,
+      "sha256": "1951592380c74f7733a0f8eb63e7b267eace226b479ca0534f9ebf2bfe308765"
+    },
+    {
+      "file": "wake-independent-preview.jpg",
+      "bytes": 176451,
+      "sha256": "24404bd0e22a2d97f3a80c8307c4a0519fe8d27cb83c05623e88c995905a0a4d"
+    },
+    {
+      "file": "wake-independent.png",
+      "bytes": 1538735,
+      "sha256": "8c88cf0a7208fa3114e8fffb3aed46b07cbc1e4efafc8012662487f6dc69ea8c"
+    },
+    {
+      "file": "wake-sampled-winds.csv.gz",
+      "bytes": 390413,
+      "sha256": "40687e35404bdc587dca2a52629e9dcbe25d2e5d26393fb9a09f1f73cd2a7d9f"
+    },
+    {
+      "file": "wake-selected-preview.jpg",
+      "bytes": 164198,
+      "sha256": "83fc478f9a394075b8916a4e8ad3293cd02aabfc1b031c190116b25738d7a216"
+    },
+    {
+      "file": "wake-selected.png",
+      "bytes": 778922,
+      "sha256": "37c43cf92a5ef70dad1e4c61bccc8a66b39e61a6b565f25953c7daf674e394bd"
+    },
+    {
+      "file": "wake-window-comparison-preview.jpg",
+      "bytes": 322305,
+      "sha256": "4cb14b1d74550a0580108af48cec7ec3146805f312191774f84fde80f56178a6"
+    },
+    {
+      "file": "wake-window-comparison.png",
+      "bytes": 2593030,
+      "sha256": "ecae3fdd66ffec9b31d4bc01b3f89ac79da8c22c957f199fd010b2749c4a559a"
+    }
+  ]
+}
