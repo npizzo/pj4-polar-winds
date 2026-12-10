@@ -1,0 +1,200 @@
+{
+  "reference": "User-supplied GOFLOW.pdf, Fig.4, page5",
+  "paper_doi": "10.1038/s41561-026-01943-0",
+  "filter": "Uniform separable box approximately 4000 km per side; longitude kernel varies with row, meridional kernel uses median tile metric; odd kernel sizes rounded to nearest grid stencil. Applied to the existing 0.2-degree-smoothed velocities before differentiation.",
+  "actual_widths_km_by_case": {
+    "t00_late": [
+      3945.683631180599,
+      4167.830224194864,
+      3725.303710571617,
+      4340.541246965045
+    ],
+    "t01_early": [
+      3945.683631180599,
+      4167.830224194864,
+      3725.303710571617,
+      4340.541246965045
+    ],
+    "t01_late": [
+      3945.683631180599,
+      4167.830224194864,
+      3725.303710571617,
+      4340.541246965045
+    ],
+    "t02_early": [
+      3945.683631180599,
+      4167.830224194864,
+      3725.303710571617,
+      4340.541246965045
+    ],
+    "t02_late": [
+      3945.683631180599,
+      4167.830224194864,
+      3725.303710571617,
+      4340.541246965045
+    ],
+    "t03_late": [
+      3945.683631180599,
+      4167.830224194864,
+      3725.303710571617,
+      4340.541246965045
+    ],
+    "t10_late": [
+      3941.7701011315767,
+      4178.573803371475,
+      4037.164437751497,
+      4449.458906645967
+    ],
+    "t11_early": [
+      3941.7701011315767,
+      4178.573803371475,
+      4037.164437751497,
+      4449.458906645967
+    ],
+    "t11_late": [
+      3941.7701011315767,
+      4178.573803371475,
+      4037.164437751497,
+      4449.458906645967
+    ],
+    "t12_early": [
+      3941.7701011315767,
+      4178.573803371475,
+      4037.164437751497,
+      4449.458906645967
+    ],
+    "t12_late": [
+      3941.7701011315767,
+      4178.573803371475,
+      4037.164437751497,
+      4449.458906645967
+    ],
+    "t13_late": [
+      3941.7701011315767,
+      4178.573803371475,
+      4037.164437751497,
+      4449.458906645967
+    ],
+    "t20_late": [
+      3941.7701011315767,
+      4178.573803371475,
+      3818.939333008173,
+      4357.820201629374
+    ],
+    "t21_early": [
+      3941.7701011315767,
+      4178.573803371475,
+      3818.939333008173,
+      4357.820201629374
+    ],
+    "t21_late": [
+      3941.7701011315767,
+      4178.573803371475,
+      3818.939333008173,
+      4357.820201629374
+    ],
+    "t22_early": [
+      3941.7701011315767,
+      4178.573803371475,
+      3818.939333008173,
+      4357.820201629374
+    ],
+    "t22_late": [
+      3941.7701011315767,
+      4178.573803371475,
+      3818.939333008173,
+      4357.820201629374
+    ],
+    "t23_late": [
+      3941.7701011315767,
+      4178.573803371475,
+      3818.939333008173,
+      4357.820201629374
+    ],
+    "t30_late": [
+      3952.966887537098,
+      4151.413438200313,
+      3835.884603591874,
+      4340.541246965045
+    ],
+    "t31_early": [
+      3952.966887537098,
+      4151.413438200313,
+      3835.884603591874,
+      4340.541246965045
+    ],
+    "t31_late": [
+      3952.966887537098,
+      4151.413438200313,
+      3835.884603591874,
+      4340.541246965045
+    ],
+    "t32_early": [
+      3952.966887537098,
+      4151.413438200313,
+      3835.884603591874,
+      4340.541246965045
+    ],
+    "t32_late": [
+      3952.966887537098,
+      4151.413438200313,
+      3835.884603591874,
+      4340.541246965045
+    ],
+    "t33_late": [
+      3952.966887537098,
+      4151.413438200313,
+      3835.884603591874,
+      4340.541246965045
+    ]
+  },
+  "selection": "All cells in each filter footprint must pass original tile support; derivative guard one cell. Fine and coarse use identical weights, tiles, initialization availability and spatial selection. Strict additionally intersects the stricter baseline gradient mask.",
+  "contours": "50/90/99 percent enclosed total selected probability; histogram truncation retained. Highest-density bin sets, not uncertainty contours or independent spatial scales.",
+  "metrics": {
+    "North_supported": {
+      "cells": 283013,
+      "area_fraction_of_original_derivative_support": 0.4757651185469974,
+      "fine_zoom_mass": 0.9962422473384993,
+      "coarse_zoom_mass": 1.0000000000000009,
+      "contour_density_levels": {
+        "85.12183599052118": "50%",
+        "5.422331575636167": "90%",
+        "0.6477482712237416": "99%"
+      }
+    },
+    "South_supported": {
+      "cells": 283225,
+      "area_fraction_of_original_derivative_support": 0.49740529712906134,
+      "fine_zoom_mass": 0.9953520366215474,
+      "coarse_zoom_mass": 1.0000000000000013,
+      "contour_density_levels": {
+        "64.20127460639064": "50%",
+        "5.630624470009349": "90%",
+        "0.4457419491228945": "99%"
+      }
+    },
+    "North_strict": {
+      "cells": 127347,
+      "area_fraction_of_original_derivative_support": 0.2051202499636044,
+      "fine_zoom_mass": 0.9995762184883947,
+      "coarse_zoom_mass": 1.0000000000000016,
+      "contour_density_levels": {
+        "240.95706625395903": "50%",
+        "7.7806438931216055": "90%",
+        "0.935241792514799": "99%"
+      }
+    },
+    "South_strict": {
+      "cells": 74166,
+      "area_fraction_of_original_derivative_support": 0.12996098325735184,
+      "fine_zoom_mass": 0.9993160314993648,
+      "coarse_zoom_mass": 1.0000000000000002,
+      "contour_density_levels": {
+        "82.29099321136414": "50%",
+        "12.505877013826": "90%",
+        "1.1509577893646759": "99%"
+      }
+    }
+  },
+  "interpretation": "Box width is a smoothing choice, not a sharp spectral cutoff or validated resolution; no 30-km Jovian resolving-power claim. Fine/low-pass differences combine true gradients and tracking noise."
+}
