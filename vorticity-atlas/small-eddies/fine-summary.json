@@ -1,0 +1,193 @@
+{
+  "regions": {
+    "wake": {
+      "iteration_vector_change_median_A": 12.111089170590667,
+      "iteration_vector_change_median_B": 9.198843109764736,
+      "iteration_zeta_change_median_A": 3.185651419854483e-05,
+      "iteration_zeta_change_median_B": 2.333062572593654e-05,
+      "cells": 72612,
+      "coverage": 0.6444032268084238,
+      "vector_rms_difference_m_s": 61.87990384776502,
+      "vorticity_rms_difference_s_inverse": 0.0001338068423282226,
+      "vorticity_correlation": 0.2365007539302802,
+      "highpass_vorticity_correlation": 0.21535423039628393,
+      "highpass_vorticity_rms_s_inverse": 8.105225650669212e-05,
+      "repeatable_fraction": 0.007064947942488845
+    },
+    "south": {
+      "iteration_vector_change_median_A": 9.476574280437493,
+      "iteration_vector_change_median_B": 9.937294878368887,
+      "iteration_zeta_change_median_A": 2.533089778571318e-05,
+      "iteration_zeta_change_median_B": 2.5897296782328218e-05,
+      "cells": 91615,
+      "coverage": 0.5696706275921677,
+      "vector_rms_difference_m_s": 58.96879425873165,
+      "vorticity_rms_difference_s_inverse": 0.00011985345507509933,
+      "vorticity_correlation": 0.2479690060658641,
+      "highpass_vorticity_correlation": 0.22876974407252573,
+      "highpass_vorticity_rms_s_inverse": 7.372851898666596e-05,
+      "repeatable_fraction": 0.006734705015554222
+    },
+    "north": {
+      "iteration_vector_change_median_A": 10.440167097910079,
+      "iteration_vector_change_median_B": 16.767746835661416,
+      "iteration_zeta_change_median_A": 2.830539505338499e-05,
+      "iteration_zeta_change_median_B": 3.438096264808849e-05,
+      "cells": 86846,
+      "coverage": 0.5400165401284658,
+      "vector_rms_difference_m_s": 51.98806120356469,
+      "vorticity_rms_difference_s_inverse": 0.00011503036338986749,
+      "vorticity_correlation": 0.18614584168621923,
+      "highpass_vorticity_correlation": 0.16195932171518712,
+      "highpass_vorticity_rms_s_inverse": 6.621939367210652e-05,
+      "repeatable_fraction": 0.007162103032954886
+    }
+  },
+  "synthetic": [
+    {
+      "kind": "fine-long",
+      "radius_of_peak_speed_km": 0,
+      "window_deg": 1.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 2.1039164395399803,
+      "vorticity_gain_same_smoothing": null,
+      "vorticity_correlation": null,
+      "vorticity_rmse_s_inverse": 6.077412058588788e-06,
+      "abs_vorticity_p99": 1.6976821887310896e-05
+    },
+    {
+      "kind": "fine-long",
+      "radius_of_peak_speed_km": 0,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 3.1528862874857677,
+      "vorticity_gain_same_smoothing": null,
+      "vorticity_correlation": null,
+      "vorticity_rmse_s_inverse": 7.847182495542193e-06,
+      "abs_vorticity_p99": 2.7957943828461116e-05
+    },
+    {
+      "kind": "fine-short",
+      "radius_of_peak_speed_km": 0,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 1.7295734665503675,
+      "vorticity_gain_same_smoothing": null,
+      "vorticity_correlation": null,
+      "vorticity_rmse_s_inverse": 4.576488237913644e-06,
+      "abs_vorticity_p99": 1.3380784657234458e-05
+    },
+    {
+      "kind": "fine-long",
+      "radius_of_peak_speed_km": 350,
+      "window_deg": 1.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 4.9740394763571905,
+      "vorticity_gain_same_smoothing": 0.9511252165750697,
+      "vorticity_correlation": 0.8496814307829235,
+      "vorticity_rmse_s_inverse": 1.6664918410679414e-05,
+      "abs_vorticity_p99": 0.0001285511809943554
+    },
+    {
+      "kind": "fine-long",
+      "radius_of_peak_speed_km": 350,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 6.500904882598988,
+      "vorticity_gain_same_smoothing": 0.9949448228503416,
+      "vorticity_correlation": 0.7784945579147858,
+      "vorticity_rmse_s_inverse": 2.2569945997369893e-05,
+      "abs_vorticity_p99": 0.0001326826061949249
+    },
+    {
+      "kind": "fine-short",
+      "radius_of_peak_speed_km": 350,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 3.661100339643162,
+      "vorticity_gain_same_smoothing": 1.0045643424903457,
+      "vorticity_correlation": 0.9378299744386408,
+      "vorticity_rmse_s_inverse": 1.0442385303336816e-05,
+      "abs_vorticity_p99": 0.00013329897660763069
+    },
+    {
+      "kind": "fine-long",
+      "radius_of_peak_speed_km": 700,
+      "window_deg": 1.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.9732941738952258,
+      "vector_rmse_m_s": 21.042675600578825,
+      "vorticity_gain_same_smoothing": 0.41405644474055675,
+      "vorticity_correlation": 0.40767908469432884,
+      "vorticity_rmse_s_inverse": 4.477306276454303e-05,
+      "abs_vorticity_p99": 0.0001071292411990405
+    },
+    {
+      "kind": "fine-long",
+      "radius_of_peak_speed_km": 700,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.9762311317532956,
+      "vector_rmse_m_s": 19.328774942110616,
+      "vorticity_gain_same_smoothing": 0.4302101817632241,
+      "vorticity_correlation": 0.42281431235848893,
+      "vorticity_rmse_s_inverse": 4.6690691151124974e-05,
+      "abs_vorticity_p99": 0.00011170104027270933
+    },
+    {
+      "kind": "fine-short",
+      "radius_of_peak_speed_km": 700,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 1.0,
+      "vector_rmse_m_s": 23.246044701437558,
+      "vorticity_gain_same_smoothing": 1.186698397311006,
+      "vorticity_correlation": 0.6786885164780393,
+      "vorticity_rmse_s_inverse": 6.85912162908489e-05,
+      "abs_vorticity_p99": 0.0004025754110447151
+    },
+    {
+      "kind": "fine-long",
+      "radius_of_peak_speed_km": 1400,
+      "window_deg": 1.0,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.9327231746465405,
+      "vector_rmse_m_s": 10.450150806361869,
+      "vorticity_gain_same_smoothing": 0.9993890498042033,
+      "vorticity_correlation": 0.9160641666127218,
+      "vorticity_rmse_s_inverse": 1.980074314461334e-05,
+      "abs_vorticity_p99": 0.0001841585784370365
+    },
+    {
+      "kind": "fine-long",
+      "radius_of_peak_speed_km": 1400,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.9415340482207499,
+      "vector_rmse_m_s": 11.079281401418564,
+      "vorticity_gain_same_smoothing": 0.9866752587703568,
+      "vorticity_correlation": 0.9398544487970553,
+      "vorticity_rmse_s_inverse": 1.7681409623767132e-05,
+      "abs_vorticity_p99": 0.00020395029232092476
+    },
+    {
+      "kind": "fine-short",
+      "radius_of_peak_speed_km": 1400,
+      "window_deg": 0.6000000000000001,
+      "sigma_deg": 0.1,
+      "support_fraction": 0.9910525237347175,
+      "vector_rmse_m_s": 39.47590414603255,
+      "vorticity_gain_same_smoothing": 1.0906100501312859,
+      "vorticity_correlation": 0.4844182770979853,
+      "vorticity_rmse_s_inverse": 0.00010685278831431156,
+      "abs_vorticity_p99": 0.0005591652492024277
+    }
+  ],
+  "fine_long_status": "All six real fine-start long fits failed during particle integration. They are excluded, not silently replaced. Synthetic fine-start fits completed."
+}
