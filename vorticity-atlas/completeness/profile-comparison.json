@@ -1,0 +1,115 @@
+{
+  "paper": "Harkett et al., arXiv:2410.02468, Figure 15d/e",
+  "source": "https://arxiv.org/html/2410.02468v1#S5.F15",
+  "source_license": "CC BY 4.0",
+  "source_raster_dimensions": [
+    2414,
+    1528
+  ],
+  "axis_calibration": {
+    "d_x": [
+      0.35714285714285715,
+      -218.9285714285714
+    ],
+    "d_y": [
+      -0.022125590230122623,
+      3.220012063735461
+    ],
+    "e_x": [
+      -0.026385202231784272,
+      352.38254616783803
+    ],
+    "e_y": [
+      -0.4237288135593219,
+      478.81355932203365
+    ]
+  },
+  "digitized_years": [
+    "2020",
+    "2021",
+    "2023"
+  ],
+  "median": "Not digitized; see original paper panels.",
+  "alignment": {
+    "native_2020_centre_W": 78.4,
+    "paper_aligned_centre_W": 301,
+    "latitude_graphic": -22.5
+  },
+  "metrics": {
+    "d": {
+      "our_full": {
+        "rmse_vs_plotted_2020_m_s": 12.24484956200672,
+        "mean_difference_m_s": -5.632173248584666,
+        "max_abs_difference_m_s": 22.594207545768214,
+        "comparison_samples": 195,
+        "minimum_m_s": -146.12255859375,
+        "maximum_m_s": 142.35581970214844
+      },
+      "our_focused": {
+        "rmse_vs_plotted_2020_m_s": 12.162430061604192,
+        "mean_difference_m_s": -4.314686008084005,
+        "max_abs_difference_m_s": 21.433444947262487,
+        "comparison_samples": 195,
+        "minimum_m_s": -144.46501322293537,
+        "maximum_m_s": 149.8138055182429
+      },
+      "released_2020": {
+        "rmse_vs_plotted_2020_m_s": 12.81695628117631,
+        "mean_difference_m_s": -4.048675382891095,
+        "max_abs_difference_m_s": 22.329270770509765,
+        "comparison_samples": 195,
+        "minimum_m_s": -145.77959588769804,
+        "maximum_m_s": 152.28270137456053
+      },
+      "previous_wide": {
+        "rmse_vs_plotted_2020_m_s": 12.24484956200672,
+        "mean_difference_m_s": -5.632173248584666,
+        "max_abs_difference_m_s": 22.594207545768214,
+        "comparison_samples": 195,
+        "minimum_m_s": -146.12255859375,
+        "maximum_m_s": 142.35581970214844
+      }
+    },
+    "e": {
+      "our_full": {
+        "rmse_vs_plotted_2020_m_s": 13.90226791371047,
+        "mean_difference_m_s": 5.632840915157783,
+        "max_abs_difference_m_s": 42.732046547582684,
+        "comparison_samples": 379,
+        "minimum_m_s": -106.4677963256836,
+        "maximum_m_s": 125.85111236572266
+      },
+      "our_focused": {
+        "rmse_vs_plotted_2020_m_s": 5.573172258714881,
+        "mean_difference_m_s": 2.791507787340639,
+        "max_abs_difference_m_s": 18.526021802208763,
+        "comparison_samples": 379,
+        "minimum_m_s": -101.38501769616718,
+        "maximum_m_s": 128.5440953233314
+      },
+      "released_2020": {
+        "rmse_vs_plotted_2020_m_s": 2.4525316789977527,
+        "mean_difference_m_s": 0.14871557198100416,
+        "max_abs_difference_m_s": 7.283026837017215,
+        "comparison_samples": 379,
+        "minimum_m_s": -105.6712038524405,
+        "maximum_m_s": 127.57598925210073
+      },
+      "previous_wide": {
+        "rmse_vs_plotted_2020_m_s": 13.26085921523331,
+        "mean_difference_m_s": 4.380023786303172,
+        "max_abs_difference_m_s": 42.732046547582684,
+        "comparison_samples": 345,
+        "minimum_m_s": -106.4677963256836,
+        "maximum_m_s": 125.85111236572266
+      }
+    }
+  },
+  "limitations": [
+    "Differences against figure curves include raster digitization and the paper's sampling/plotting choices.",
+    "The released 2020 numerical field is also checked against the plotted 2020 curve; it is not assumed identical.",
+    "2021/2023 numerical wind fields are not available here; their curves are visual context, not same-date validation.",
+    "Shaded range is sensitivity to initialization, not a confidence interval.",
+    "Focused and broad results have different processing; the focused curve is not evidence for equally good performance across the full disk."
+  ]
+}

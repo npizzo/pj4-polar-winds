@@ -1,0 +1,38 @@
+{
+  "scope": "Diagnostic coordinate scan of released 2020 reference against digitized Figure 15d; no correction applied to the comparison.",
+  "nominal_rmse_longitude_latshift": [
+    12.81695628117547,
+    78.39999999999984,
+    5.551115123125783e-16
+  ],
+  "best_rmse_longitude_latshift": [
+    1.4318232234877737,
+    78.29999999999984,
+    -0.2999999999999997
+  ],
+  "best_longitude_only": [
+    11.03318111126669,
+    77.69999999999987,
+    5.551115123125783e-16
+  ],
+  "best_latitude_only": [
+    1.497401539723487,
+    78.39999999999984,
+    -0.2999999999999997
+  ],
+  "warning": "An improved fitted match does not establish which coordinate/cut the authors used.",
+  "half_profile_tests": {
+    "northern": {
+      "rms_m_s_and_best_latitude_shift_degrees": [
+        1.4941504079266772,
+        -0.32499999999999973
+      ]
+    },
+    "southern": {
+      "rms_m_s_and_best_latitude_shift_degrees": [
+        0.7987446960302291,
+        -0.2999999999999997
+      ]
+    }
+  }
+}

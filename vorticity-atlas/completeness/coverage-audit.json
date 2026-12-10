@@ -1,0 +1,263 @@
+[
+  {
+    "dataset": "hubble",
+    "fractions_of_usable_overlap_within60": {
+      "original_basic": 0.8736241794559216,
+      "original_repeatability": 0.31743509779684853,
+      "without_buffer": 0.9245862572781793,
+      "one_nearby_pair": 0.959059072531696,
+      "within_one_degree_of_accepted_match": 0.9878403672886809,
+      "full_geometric_reconstruction": 1.0
+    },
+    "regions": {
+      "original_supported": {
+        "cells": 1887538,
+        "area_fraction": 0.8736241794559216,
+        "both_variants_fraction": 0.8291943503154328,
+        "velocity_difference_p50_p95": [
+          6.59977388381958,
+          64.39721069335937
+        ],
+        "vorticity_difference_p50_p95": [
+          7.508530870836694e-06,
+          3.6933634328306644e-05
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.4516677970622848
+      },
+      "new_nearby": {
+        "cells": 250207,
+        "area_fraction": 0.1142161878327593,
+        "both_variants_fraction": 0.34892400665279283,
+        "velocity_difference_p50_p95": [
+          12.352824211120605,
+          93.69330635070789
+        ],
+        "vorticity_difference_p50_p95": [
+          9.161145953839878e-06,
+          4.002520636277036e-05
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.30833355910700494
+      },
+      "farther_model_only": {
+        "cells": 26192,
+        "area_fraction": 0.01215963271131912,
+        "both_variants_fraction": 0.058219859758365765,
+        "velocity_difference_p50_p95": [
+          20.81404685974121,
+          90.43987884521482
+        ],
+        "vorticity_difference_p50_p95": [
+          8.90741193870781e-06,
+          2.873426819860469e-05
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.17504884027257792
+      },
+      "all_reconstructed": {
+        "cells": 2163937,
+        "area_fraction": 1.0,
+        "both_variants_fraction": 0.7649649358981866,
+        "velocity_difference_p50_p95": [
+          6.832503795623779,
+          65.75954246520996
+        ],
+        "vorticity_difference_p50_p95": [
+          7.593450391141232e-06,
+          3.7098121538292617e-05
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.44394444457064486
+      }
+    },
+    "change_on_old_support": {
+      "velocity_rms": 10.413581848144531,
+      "vorticity_rms": 4.532942966761766e-06
+    },
+    "caveats": [
+      "Coverage is not accuracy. The full reconstruction includes values with no nearby accepted match.",
+      "No new tracking was run; existing smoothed tile fits are reassembled without the old internal support mask.",
+      "The one-degree proximity is in the longitude/latitude map grid, not a constant physical radius.",
+      "All versions retain illumination/limb screening, >=2 geometric pairs, finite winds below 250 m/s, and 0.6 degree outer tile guard.",
+      "Additional repeatability flags are reported separately; they no longer dictate completeness.",
+      "Per-tile vorticities are blended as in the previous pipeline, rather than differentiated across mosaic seams."
+    ],
+    "published_combination_policy": "Preserve every original supported u, v and zeta value exactly; use expanded fits only in previously missing cells. New values remain explicitly flagged. No differentiation across fill boundaries is applied.",
+    "published_change_on_old_support": {
+      "u": 0.0,
+      "v": 0.0,
+      "zeta": 0.0
+    }
+  },
+  {
+    "dataset": "july",
+    "fractions_of_usable_overlap_within60": {
+      "original_basic": 0.8943157316618081,
+      "original_repeatability": 0.3031042011705735,
+      "without_buffer": 0.9378714436683144,
+      "one_nearby_pair": 0.9533713820678563,
+      "within_one_degree_of_accepted_match": 0.9822454602651723,
+      "full_geometric_reconstruction": 0.9930810479628087
+    },
+    "regions": {
+      "original_supported": {
+        "cells": 1340779,
+        "area_fraction": 0.8943157316618081,
+        "both_variants_fraction": 0.9450553382480558,
+        "velocity_difference_p50_p95": [
+          8.904638290405273,
+          96.75957679748535
+        ],
+        "vorticity_difference_p50_p95": [
+          8.538076599506894e-06,
+          5.4460431783809327e-05
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.3768458534752758
+      },
+      "new_nearby": {
+        "cells": 126949,
+        "area_fraction": 0.08792972860336438,
+        "both_variants_fraction": 0.8197355394773769,
+        "velocity_difference_p50_p95": [
+          44.574066162109375,
+          197.7366958618164
+        ],
+        "vorticity_difference_p50_p95": [
+          2.2842634280095808e-05,
+          9.78360963927116e-05
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.10145590268690585
+      },
+      "farther_model_only": {
+        "cells": 15950,
+        "area_fraction": 0.010835587697636121,
+        "both_variants_fraction": 0.5984267895820786,
+        "velocity_difference_p50_p95": [
+          28.797127723693848,
+          235.9449920654296
+        ],
+        "vorticity_difference_p50_p95": [
+          1.804398198146373e-05,
+          0.00010716903416323458
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.2750029712947517
+      },
+      "all_reconstructed": {
+        "cells": 1483678,
+        "area_fraction": 0.9930810479628087,
+        "both_variants_fraction": 0.930177136753406,
+        "velocity_difference_p50_p95": [
+          10.1549711227417,
+          113.7089889526367
+        ],
+        "vorticity_difference_p50_p95": [
+          9.133604180533439e-06,
+          6.0692951956298126e-05
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.3546423999747231
+      }
+    },
+    "change_on_old_support": {
+      "velocity_rms": 21.752680482105983,
+      "vorticity_rms": 1.0738113784464092e-05
+    },
+    "caveats": [
+      "Coverage is not accuracy. The full reconstruction includes values with no nearby accepted match.",
+      "No new tracking was run; existing smoothed tile fits are reassembled without the old internal support mask.",
+      "The one-degree proximity is in the longitude/latitude map grid, not a constant physical radius.",
+      "All versions retain illumination/limb screening, >=2 geometric pairs, finite winds below 250 m/s, and 0.6 degree outer tile guard.",
+      "Additional repeatability flags are reported separately; they no longer dictate completeness.",
+      "Per-tile vorticities are blended as in the previous pipeline, rather than differentiated across mosaic seams."
+    ],
+    "published_combination_policy": "Preserve every original supported u, v and zeta value exactly; use expanded fits only in previously missing cells. New values remain explicitly flagged. No differentiation across fill boundaries is applied.",
+    "published_change_on_old_support": {
+      "u": 0.0,
+      "v": 0.0,
+      "zeta": 0.0
+    }
+  },
+  {
+    "dataset": "november",
+    "fractions_of_usable_overlap_within60": {
+      "original_basic": 0.8537807887293997,
+      "original_repeatability": 0.032265956378908195,
+      "without_buffer": 0.9026641273005876,
+      "one_nearby_pair": 0.9130632352206078,
+      "within_one_degree_of_accepted_match": 0.9461244263063665,
+      "full_geometric_reconstruction": 0.9691807744186377
+    },
+    "regions": {
+      "original_supported": {
+        "cells": 567092,
+        "area_fraction": 0.8537807887293997,
+        "both_variants_fraction": 0.9841651617097861,
+        "velocity_difference_p50_p95": [
+          16.399520874023438,
+          79.5910278320312
+        ],
+        "vorticity_difference_p50_p95": [
+          2.148771091015078e-05,
+          9.928507133736269e-05
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.12426456014289479
+      },
+      "new_nearby": {
+        "cells": 65076,
+        "area_fraction": 0.09234363757696668,
+        "both_variants_fraction": 0.7338282025278087,
+        "velocity_difference_p50_p95": [
+          35.96469497680664,
+          151.17211074829092
+        ],
+        "vorticity_difference_p50_p95": [
+          3.0229064577724785e-05,
+          0.00015996863876353019
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.1281212192365264
+      },
+      "farther_model_only": {
+        "cells": 16842,
+        "area_fraction": 0.02305634811227153,
+        "both_variants_fraction": 0.4731111981048144,
+        "velocity_difference_p50_p95": [
+          17.715991973876953,
+          106.89561424255342
+        ],
+        "vorticity_difference_p50_p95": [
+          5.956337645329768e-06,
+          6.99823478498729e-05
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.3845265220081872
+      },
+      "all_reconstructed": {
+        "cells": 649010,
+        "area_fraction": 0.9691807744186377,
+        "both_variants_fraction": 0.9481553022067561,
+        "velocity_difference_p50_p95": [
+          17.22256088256836,
+          88.55300979614255
+        ],
+        "vorticity_difference_p50_p95": [
+          2.1668654881068505e-05,
+          0.00010466800449648872
+        ],
+        "agreement_10ms_1e5_fraction_of_common": 0.12763840227845963
+      }
+    },
+    "change_on_old_support": {
+      "velocity_rms": 12.451750990195034,
+      "vorticity_rms": 1.2887488638664145e-05
+    },
+    "caveats": [
+      "Coverage is not accuracy. The full reconstruction includes values with no nearby accepted match.",
+      "No new tracking was run; existing smoothed tile fits are reassembled without the old internal support mask.",
+      "The one-degree proximity is in the longitude/latitude map grid, not a constant physical radius.",
+      "All versions retain illumination/limb screening, >=2 geometric pairs, finite winds below 250 m/s, and 0.6 degree outer tile guard.",
+      "Additional repeatability flags are reported separately; they no longer dictate completeness.",
+      "Per-tile vorticities are blended as in the previous pipeline, rather than differentiated across mosaic seams."
+    ],
+    "published_combination_policy": "Preserve every original supported u, v and zeta value exactly; use expanded fits only in previously missing cells. New values remain explicitly flagged. No differentiation across fill boundaries is applied.",
+    "published_change_on_old_support": {
+      "u": 0.0,
+      "v": 0.0,
+      "zeta": 0.0
+    }
+  }
+]
