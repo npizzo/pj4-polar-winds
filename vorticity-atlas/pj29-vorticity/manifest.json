@@ -1,0 +1,46 @@
+{
+  "processing.zip": {
+    "bytes": 61330,
+    "sha256": "df7cab13dc86f4cad4ee165382f542a763ef2b30cd36601c4799f83c32276931"
+  },
+  "source-products.json": {
+    "bytes": 172028,
+    "sha256": "348f4ead35d76f1a1e9455b02358f80321375c5025607678b554fa3a61fad620"
+  },
+  "same-estimator.png": {
+    "bytes": 314867,
+    "sha256": "d1567ee47ddd068d817d2f25d5e70ee4bd060a6611fc957d68e0702b843294d9"
+  },
+  "hubble-jiram-vorticity.jpg": {
+    "bytes": 233494,
+    "sha256": "4ae0172425e51ced6a849ae47341bdcf3e51c2435171c4a3aeab0f75f528f52a"
+  },
+  "independent-check.jpg": {
+    "bytes": 304714,
+    "sha256": "b4edcf56c5e276297e72abf5cc093c8b5844f95a820d1ffae1b8f96fa33b7393"
+  },
+  "summary.json": {
+    "bytes": 9988,
+    "sha256": "c5b611a1a80484c934728ad63f73a62616546df301eb0a17ce779b106d40dea6"
+  },
+  "index.html": {
+    "bytes": 7136,
+    "sha256": "08fda689ef5cac1cc54f3776dfb3c274343acca0f32fca36392d6c6b992559f4"
+  },
+  "same-estimator.jpg": {
+    "bytes": 159582,
+    "sha256": "81ffaf8540ac2d60956ffa203091c005d7ecae72ca6a0838cbdea5f802eafb37"
+  },
+  "sampled-fields.npz": {
+    "bytes": 589745,
+    "sha256": "16231699a3e2e3759f3f1fd2fde8a89fea343ef8c90456143f34bb2d3f072028"
+  },
+  "independent-check.png": {
+    "bytes": 634625,
+    "sha256": "3cf5bf9b3ebb72b9271c69b6caff69574f841a4f5d621547bfa4e1ba0d45407a"
+  },
+  "hubble-jiram-vorticity.png": {
+    "bytes": 1029618,
+    "sha256": "2781ea3f06538b5edd9f021c04de82b45310be64a3344081da482070cd678b30"
+  }
+}

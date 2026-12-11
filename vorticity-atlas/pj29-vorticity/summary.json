@@ -1,0 +1,242 @@
+{
+  "hubble_summary": {
+    "method": "Fresh oblate-planet curl of existing independently navigated Hubble ACCIV winds, differentiated on original haloed tiles before blending",
+    "time": "2020-09-20 02:59\u201314:47 UTC",
+    "bounds_west": [
+      115,
+      30
+    ],
+    "bounds_planetographic": [
+      -48,
+      -5
+    ],
+    "supported_fraction": 0.9682180919949507,
+    "repeatable_fraction": 0.34786425687262973,
+    "previous_product_max_difference_s_inverse": 3.6374551645474568e-12,
+    "grid_degrees": 0.1,
+    "pre_derivative_smoothing_sigma_degrees": 0.2,
+    "tracking_window_degrees": 2,
+    "limitation": "Grid spacing is not physical resolution; two initializations share images and are not independent measurements."
+  },
+  "geometry_summary": {
+    "sources": 98,
+    "covering_frames": 68,
+    "pairs": 298,
+    "eligible_pairs": 177,
+    "eligible_core_pairs": 23,
+    "baseline_seconds": {
+      "count": 177.0,
+      "mean": 1111.872282377744,
+      "std": 310.6139412853799,
+      "min": 902.0259999036789,
+      "25%": 992.3539998531342,
+      "50%": 1022.5169999599457,
+      "75%": 1052.6569999456406,
+      "max": 2105.282999753952
+    },
+    "native_km": {
+      "count": 177.0,
+      "mean": 114.31507752844169,
+      "std": 22.222575927090244,
+      "min": 78.94891357421875,
+      "25%": 90.94866180419922,
+      "50%": 121.37698364257812,
+      "75%": 132.71534729003906,
+      "max": 155.0010986328125
+    },
+    "eligible_coverage_fraction": 0.36640451703972576,
+    "grs_eligible_coverage_fraction": 0.8154158215010142
+  },
+  "repeatability": {
+    "1000": {
+      "common_cells": 234,
+      "common_fraction": 0.01572897761645493,
+      "zeta_correlation": 0.8823712043152856,
+      "zeta_difference_rms": 1.0822089352621445e-05,
+      "velocity_difference_rms": 48.27053172602664,
+      "agreement_cells": 80,
+      "median_zeta": -4.435882581917339e-06,
+      "zeta_p01_p99": [
+        -5.377360512000951e-05,
+        4.0217659920018606e-05
+      ]
+    },
+    "2000": {
+      "common_cells": 2445,
+      "common_fraction": 0.1643476507360355,
+      "zeta_correlation": 0.9101038870481177,
+      "zeta_difference_rms": 6.097681208609972e-06,
+      "velocity_difference_rms": 46.71443725013077,
+      "agreement_cells": 1315,
+      "median_zeta": -5.913118659564254e-06,
+      "zeta_p01_p99": [
+        -3.4338386944524405e-05,
+        3.6839313740329544e-05
+      ]
+    }
+  },
+  "controls": {
+    "scope": "Ideal translations and rotations of actual projected radiance texture. Tests fitting; excludes independent camera errors, cloud evolution and full map vorticity recovery.",
+    "trials": 940,
+    "summary": [
+      {
+        "rotation_rad": 0,
+        "accepted": 527,
+        "p95_displacement_error_chart_px": 0.05716450315508866,
+        "median_recovered_chart_curl": 0.0,
+        "true_chart_curl": 0.0
+      },
+      {
+        "rotation_rad": 0.01,
+        "accepted": 173,
+        "p95_displacement_error_chart_px": 0.09672477622600449,
+        "median_recovered_chart_curl": 0.020109502734324183,
+        "true_chart_curl": 0.01999966666833333
+      },
+      {
+        "rotation_rad": -0.01,
+        "accepted": 173,
+        "p95_displacement_error_chart_px": 0.09735173586158993,
+        "median_recovered_chart_curl": -0.019199660466073378,
+        "true_chart_curl": -0.01999966666833333
+      }
+    ]
+  },
+  "navigation_sensitivity": {
+    "scope": "Illustrative independent detector pointing offsets: 0.1 native pixel standard deviation per axis per frame, six random trials; not a measured error bar; excludes roll and common camera-model errors",
+    "fit_radius_km": 2000,
+    "grid_deg": 1,
+    "perturbation_rms_zeta": 1.7705516357304153e-07,
+    "p95_abs_zeta_change": 3.640037153727433e-07
+  },
+  "window_comparison": {
+    "11": {
+      "accepted": 101650,
+      "pairs": 135,
+      "images": 58,
+      "template_km_percentiles": [
+        426.68183075783816,
+        505.1393861321227,
+        701.2268284676576
+      ],
+      "1000": {
+        "all_fraction": 0.27592928681857903,
+        "common_fraction": 0.038851919069704914,
+        "grs_all_fraction": 0.16227180527383367,
+        "grs_common_cells": 0,
+        "agreement_fraction": 0.014586274114404786,
+        "zeta_correlation": 0.8168364329134883,
+        "zeta_difference_rms": 1.341343829373603e-05,
+        "velocity_difference_rms": 50.710200449761764
+      },
+      "2000": {
+        "all_fraction": 0.3255360623781676,
+        "common_fraction": 0.22672581837736103,
+        "grs_all_fraction": 0.4117647058823529,
+        "grs_common_cells": 31,
+        "agreement_fraction": 0.12354641392753915,
+        "zeta_correlation": 0.8212676635138895,
+        "zeta_difference_rms": 8.966046292373138e-06,
+        "velocity_difference_rms": 46.08463920920353
+      }
+    },
+    "15": {
+      "accepted": 112867,
+      "pairs": 128,
+      "images": 57,
+      "template_km_percentiles": [
+        581.7691065555748,
+        687.7632785208874,
+        949.6636639307384
+      ],
+      "1000": {
+        "all_fraction": 0.2633595482960274,
+        "common_fraction": 0.03454997647375143,
+        "grs_all_fraction": 0.17647058823529413,
+        "grs_common_cells": 0,
+        "agreement_fraction": 0.012435302816428044,
+        "zeta_correlation": 0.8270132783103366,
+        "zeta_difference_rms": 1.3161837937335541e-05,
+        "velocity_difference_rms": 52.264330201331404
+      },
+      "2000": {
+        "all_fraction": 0.3108825704107011,
+        "common_fraction": 0.2122739799690798,
+        "grs_all_fraction": 0.3488843813387424,
+        "grs_common_cells": 29,
+        "agreement_fraction": 0.11527861800094105,
+        "zeta_correlation": 0.8810256827169769,
+        "zeta_difference_rms": 7.155796681948445e-06,
+        "velocity_difference_rms": 45.477846587438464
+      }
+    },
+    "21": {
+      "accepted": 107614,
+      "pairs": 126,
+      "images": 56,
+      "template_km_percentiles": [
+        814.6328659876659,
+        960.328489516626,
+        1317.7040250936402
+      ],
+      "1000": {
+        "all_fraction": 0.2420514888754453,
+        "common_fraction": 0.02513947704510318,
+        "grs_all_fraction": 0.08113590263691683,
+        "grs_common_cells": 0,
+        "agreement_fraction": 0.00860388519190697,
+        "zeta_correlation": 0.8038476574273353,
+        "zeta_difference_rms": 1.4493991504375664e-05,
+        "velocity_difference_rms": 49.89454629462695
+      },
+      "2000": {
+        "all_fraction": 0.29239766081871343,
+        "common_fraction": 0.1849163137729381,
+        "grs_all_fraction": 0.2535496957403651,
+        "grs_common_cells": 7,
+        "agreement_fraction": 0.10008738320898031,
+        "zeta_correlation": 0.895067669690824,
+        "zeta_difference_rms": 6.6479246226298716e-06,
+        "velocity_difference_rms": 46.308592439115294
+      }
+    }
+  },
+  "same_estimator_summary": {
+    "common_cells": 4612,
+    "map_correlation": 0.7671874309461684,
+    "rms_difference_s_inverse": 1.2069385510167521e-05,
+    "grs_common_cells": 172,
+    "warning": "Not a validation statistic: dates differ by four days, no parcel advection, different wavelengths, substantial zonal-shear contribution. Same spatial estimator is not identical instrumental resolution."
+  },
+  "status": "Hubble vorticity recomputed; JIRAM diagnostic vorticity derived, not a validated GRS circulation map.",
+  "selected_window_chart_pixels": 15,
+  "jiram_sampling_chart_pixels": 3,
+  "jiram_fit_description": "Local quadratic velocity fit with separate nuisance intercepts for each image pair, equal pair weights, Huber reweighting and measured two-dimensional spatial leverage. At least 24 matches and two pairs; no extrapolation beyond the fit-support checks. Pair intercepts suppress constant pointing-offset contamination of gradients. They do not solve camera pointing.",
+  "dates": {
+    "Hubble": "2020-09-20 02:59\u201314:47 UTC",
+    "JIRAM": "2020-09-16; native products in 04:00\u201306:00 interval"
+  },
+  "definitions": {
+    "zeta": "outward-positive physical curl on Jupiter oblate ellipsoid; positive is anticyclonic in the southern hemisphere",
+    "fit_radius": "Gaussian weight scale; cutoff 1.5 radii, hence 3 radii diameter",
+    "fractions": "fractions of uniformly spaced map cells in the full displayed rectangle, not percentage of all native pixels or independent statistical samples"
+  },
+  "limitations": [
+    "No SQG, geostrophic or incompressible-flow closure is imposed.",
+    "JOVE is used for provenance and projection conventions. The displayed JIRAM vorticity is our new native-frame motion estimate, not an official precomputed JOVE wind product.",
+    "Calibrated RDR images, reconstructed SPICE geometry and detector-distortion correction are used; no independent pointing solution is fitted.",
+    "Accepted windows overlap; counts are not independent samples. A/B image-disjoint tests are stronger than counting tracks.",
+    "Absolute A/B winds disagree by about 45\u201352 m/s RMS. Broad gradients repeat better; common systematic errors can survive.",
+    "The illustrative pointing test is not an observational uncertainty estimate. Synthetic ideal-image warps do not validate full atmospheric recovery.",
+    "The instruments differ in date, wavelength and vertical sensitivity. Cross-map correlation is dominated partly by banded shear and is not a test of individual eddies.",
+    "The fine GRS estimate lacks independent-image overlap; no robust GRS vorticity profile or small-eddy claim is made.",
+    "Hubble has its own tracking and navigation limitations; existing two-seed agreement is not an independent-image validation."
+  ],
+  "analytic_curl_check": {
+    "test": "Known meridional linear shear plus arbitrary per-pair meridional offsets (50 m/s standard deviation), on actual irregular match locations",
+    "cells": 1111,
+    "median_relative_error": -0.01749421385143688,
+    "p95_absolute_relative_error": 0.04793455418327994,
+    "sign_correct_fraction": 1.0
+  }
+}
